@@ -1,0 +1,14 @@
+{
+  "commit_sha": "d2965632a3c29b179a45f29924c57a706f83d405",
+  "branch": "main",
+  "committed_files": [
+    "STAGE1_PREREG.md",
+    "stage1_grouping.py",
+    "stage1_prereg_freeze.json"
+  ],
+  "freeze_file": "stage1_prereg_freeze.json",
+  "freeze_file_sha256": "1632ecc8c98ea663d69384ee1a093171ab6cb558a7d388ffed54c9ae50332afd",
+  "prereg_sha256": "2c624bc0e09c239981e412ea7874c9d04b2c4938440bd045cc2794003c683c27",
+  "module_sha256": "04486c29d0fa9f2a18083bf08ed07b4f07f3d899cf5414cbe9cdef9c4928b294",
+  "committed_at": "2026-12-10 12:37:07"
+}
