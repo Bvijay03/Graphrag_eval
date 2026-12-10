@@ -1,0 +1,7 @@
+{
+  "prereg_file": "STAGE1_PREREG.md",
+  "prereg_sha256": "2c624bc0e09c239981e412ea7874c9d04b2c4938440bd045cc2794003c683c27",
+  "module_file": "stage1_grouping.py",
+  "module_sha256": "04486c29d0fa9f2a18083bf08ed07b4f07f3d899cf5414cbe9cdef9c4928b294",
+  "frozen_at": "2026-12-10 12:36:39"
+}
