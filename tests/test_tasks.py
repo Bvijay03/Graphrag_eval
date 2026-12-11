@@ -874,6 +874,46 @@ def test_qwen3_14b_full_pipeline_and_gates(base_cfg, tmp_path, monkeypatch):
     assert (b2_dir / "qwen3_14b_summary.md").exists()
 
 
+def test_rivals_r2_and_classmate_sheet(base_cfg, tmp_path):
+    import csv as _csv
+    import qwen3_14b_run as qr
+    import rivals_audit as ra
+
+    cfg = yaml.safe_load(yaml.safe_dump(base_cfg))
+    cfg["experiment"]["p_out_values"] = [0.004, 0.01]
+    cfg["experiment"]["n_graphs"] = 3
+    frozen_dir = tmp_path / "frozen"
+    generate_all_graphs(cfg, frozen_dir)
+
+    cfg_8 = yaml.safe_load(yaml.safe_dump(cfg))
+    cfg_8["llm"]["model"] = "qwen3:8b"
+    b_dir = tmp_path / "r8"
+    b_zip = tmp_path / "b8.zip"
+    qr.run_14b_session(cfg_8, frozen_dir, b_dir, bundle_path=b_zip, log=lambda *_a: None)
+
+    r2_dir = tmp_path / "r2_out"
+    res = ra.run_r2_audit([("qwen3:8b", b_zip)], frozen_dir, r2_dir, verify_v2_freeze=False)
+    for pol in ("keep", "drop-community"):
+        vmap = res["qwen3:8b"]["by_p"]["0.004"][pol]["variants"]
+        assert vmap["kept_both"]["cut"] <= vmap["one_random_copy"]["cut"] <= vmap["kept_any"]["cut"]
+        assert "p_holm_2" in vmap["one_random_copy"]
+    assert (r2_dir / "rivals_r2_summary.md").exists()
+
+    cm_csv = tmp_path / "cm.csv"
+    cm_sp = tmp_path / "cm_split.json"
+    ra.generate_classmate_8b_sheet(b_zip, frozen_dir, cm_csv, cm_sp, exclude_split_json=None, per_cell=5, seed=123)
+    rows = list(_csv.DictReader(open(cm_csv, encoding="utf-8")))
+    assert len(rows) == 20
+    for idx, r in enumerate(rows):
+        r["label"] = "kept" if idx % 2 == 0 else "absent"
+    with open(cm_csv, "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=["id", "fact_text", "context", "label"])
+        w.writeheader()
+        w.writerows(rows)
+    ev = ra.evaluate_classmate_labels(cm_csv, cm_sp, out_json=tmp_path / "cm_ev.json")
+    assert ev["n"] == 20 and ev["tp"] + ev["fn"] == 10
+
+
 # --- WHAT TO BE ABLE TO EXPLAIN ---
 # 1. Thinking guard tests: Verify OllamaLLM fails loudly on old packages and warns on bloated outputs.
 # 2. QA-disabled & budget tests: Verify qa_n=0 and budget limits stop cleanly and preserve schema.

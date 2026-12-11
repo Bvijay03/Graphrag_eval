@@ -38,3 +38,17 @@ Observed pre-outcome `--counts-only` truncation counts (`completion_tokens >= 40
   - `cut` (`n = 30`): Precision `1.000` `[0.796, 1.000]`, Recall `1.000`, FHR `0.000` `[0.000, 0.204]`.
   - `cut − within` FHR diff `-0.062` `[-0.283, +0.148]` (Fisher `p = 1.0000`); precision diff `+0.067` `[-0.144, +0.298]` (Fisher `p = 1.0000`); **`stratum_bias_detected = False`**.
 - **Decision:** Raw frozen `v2` remains the primary outcome scorer for `qwen3:14b`.
+
+---
+
+## 4. Verified Order of Events & Hardware Equivalence
+
+1. `2026-12-11 07:21:53 +0530` — Git commit `4304c8d` (`QWEN3_14B_PLAN.md` feasibility protocol, before `12`-call feasibility pass at `09:24 +0530`).
+2. `2026-12-11 11:03:44 +0530` — Git commit `0aa946c` (locked `n_graphs = 20` -> `19` connected/density, before first full-run job `2026-12-11 11:28:54 +0530` / `05:58:54 UTC`).
+3. `2026-12-11 21:15:16 +0530` — Merged `bundles/qwen3_14b_bundle_1.zip` (`19` jobs, `Tesla T4`, `CUDA_VISIBLE_DEVICES=0`) + `bundles/qwen3_14b_bundle_2.zip` (`22` jobs, `Tesla T4`, `CUDA_VISIBLE_DEVICES ∈ {0, 1}`) into `bundles/qwen3_14b_bundle.zip` (`38/38`); `--counts-only` and blind `60`-item sheet drawn at `21:16:30 +0530` (zero `L2` computed).
+4. `2026-12-11 21:30:38 +0530` — Blind labels completed (`qwen3_14b_labels_labeled.csv`, `60/60`, `SHA256: 37a9e3cb...`).
+5. `2026-12-11 21:31:29 +0530` — Pre-outcome matcher gate evaluated (`qwen3_14b_matcher_check.json`: `59/60`, `stratum_bias_detected = False`).
+6. `2026-12-11 21:36:00–21:36:01 +0530` — `QWEN3_14B_ADDENDUM.md` (`21:36:00`) and `RIVALS_PREREG.md` (`21:36:01`) written; committed in `02d00c2` at `21:44:33 +0530`.
+7. `2026-12-11 21:45:11 +0530` — `qwen3_14b_run.py --analyze` executed (`38 s` after commit `02d00c2`, `9m 10s` after `RIVALS_PREREG.md` mtime).
+8. `git push` note: automated shell push hits local TLS trust block (`schannel: SEC_E_UNTRUSTED_ROOT`); user must run `git push` from their own terminal to mirror commits onto `origin`.
+
