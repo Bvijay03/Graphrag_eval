@@ -852,6 +852,7 @@ def test_qwen3_14b_full_pipeline_and_gates(base_cfg, tmp_path, monkeypatch):
         w.writerows(rows)
     ev = qr.evaluate_14b_labels(csv_p, split_p, out_json=b2_dir / "mc.json", out_md=b2_dir / "mc.md")
     assert ev["n_total"] == 20 and ev["by_stratum"]["within"]["n"] == 10 and ev["by_stratum"]["cut"]["n"] == 10
+    assert ev["overall"]["tp"] + ev["overall"]["fn"] == 10 and ev["overall"]["fp"] + ev["overall"]["tn"] == 10
     assert (b2_dir / "mc.md").exists()
 
     # 5. Outcome analyzer: primary drop-community + keep + 2-density Holm + paired 14b vs 8b

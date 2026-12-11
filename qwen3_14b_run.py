@@ -447,7 +447,7 @@ def evaluate_14b_labels(labels_csv, split_json, out_json=None, out_md=None):
             "miss_rate": mr, "mr_ci95": [mr_lo, mr_hi],
         }
 
-    all_rows = [(meta_by_id[i], labels[i]) for i in meta_by_id]
+    all_rows = [(meta_by_id[i], labels[i]["label"]) for i in meta_by_id]
     overall = _stats_for(all_rows)
     by_stratum = {
         st: _stats_for([(m, lb) for m, lb in all_rows if m["stratum"] == st])
