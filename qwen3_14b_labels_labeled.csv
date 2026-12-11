@@ -1,0 +1,1181 @@
+id,fact_text,context,label
+m14b_000,Pelanqui137 acquired Pelvenora147.,"- **Fenpelyos144** is funded by **Kabarpel156** and **Kalexpel149**, and it founded **Tovyosgal138** and **Kaquibar163**.
+- **Tovyosgal138** is funded by **Venquiven145** and **Kabarpel156**, and it acquired **Pelanqui137**.
+- **Kalexpel149** is funded by **Oratrizun126**, and it founded **Fenpelyos144** and **Pelanqui137**.
+2.
+- **Lexsoldax157** partners with **Baryosvor90**.
+- **Rinvorora160** partners with **Tritriqui36** and is a member of **Yosvenora133** and **Pelvenora147**.
+- **Venbarqui140** partners with **Nelannel155**, **Anvenzun142**, and **Daxzunven143**.
+- **Daxsolgal150** partners with **Pelvenora147** and **Kabarpel156**.
+- **Tritovora159** partners with **Yosvenora133** and **Daxzunven143**.",absent
+m14b_001,Rinbardax131 is located in Bargalora64.,"- **Fendaxbar121** partners with **Nelnelven124**, **Galventov114**, and **Rinvenrin122**.
+- **Daxmirzun105** partners with **Rinbardax131**, **Daxgalqui125**, and **Solkalex123**.
+- **Rinvormir145** partners with **Lexsolvor12**, **Mirvensol8**, **Oragalvor95**, and **Daxgalqui125**.
+**Locations**:
+   - **Galdaxan119** is located in **Kayoska22**.
+- **Rinbardax131** is located in **Quigalka106** and **Bargalora64**.
+- **Nelzunqui99** is located in **Quigalka106**, **Pelgalka128**, and **Rinbardax131**.
+- **Lexfenka118** is located in **Barquiora100** and **Fenkaka108**.",kept
+m14b_002,Venvenzun195 partners with Triquitov65.,"**Locations and Memberships:**
+   - **Nelbarbar181** is located in **Andaxdax41** and is part of **Rinvenzun194**.
+- **Rinvenzun194** is located in **Nelzunnel183** and **Galtovtov186**, and is a member of **Venvenzun195**.
+- **Yoskazun174** is located in **Angalmir114** and is a member of **Fenkanel163** and **Fendaxtov57**.
+- **Fenzuntov190** was founded by **Venquinel191**.
+- **Anbarvor188** was founded by **Pelpelmir192** and **Venvenzun195**.
+3.
+- **Fenyosora178** is funded by **Barmirlex165**.
+- **Vortrigal170** is funded by **Venvenzun195**.
+- **Pelpelmir192** is funded by **Rinvenzun194**.
+- **Oraanmir168** partners with **Barmirlex165** and **Venkaora177**.
+- **Triquitov65** partners with **Vorgallex72**, **Solfenyos24**, and **Quivoran94**.
+- **Rinvenzun194** partners with **Anbarvor188** and **Nelzunnel183**.
+- **Triyospel71** works at **Vortrigal170**.
+- **Vortrigal170** works at **Triquitov65**.
+- **Vortovqui137** works at **Tovsoldax169**.",absent
+m14b_003,Venzunnel3 works at Fentrifen156.,"- **Acquired** Mirvenven111 and **supplies** Yoslexrin101.
+- **Partners with** Tribarrin130, Fentrifen156, and Pelkamir115.
+- **Works at** Kaorabar110, Bartovora100, and Kavorfen89.
+15.
+**Fentrifen156**:
+    - **Acquired** Quifenrin60 and **funded by** Neldaxlex106.
+- **Supplies** Pelvorrin105 and **partners with** Pelvorrin105 and Nelnelqui42.
+- **Works at** Mirdaxnel40 and **located in** Yoskalex28.
+### **Key Relationships and Patterns:**
+- **Acquisitions** are widespread, with entities like Barvenpel121, Nelvortov1, and Fentrifen156 acquiring other entities.
+- **Funding** flows from larger entities (e.g., Nellexmir108, Neldaxlex106) to smaller ones (e.g., Solgalora112, Galtrilex117).",absent
+m14b_004,Daxzunvor34 supplies Fenoralex35.,"- **Neltovyos24** is funded by **Daxorazun145**.
+- **Daxzunvor34** supplies **Fenoralex35** and **Anvortov123**.
+### **Memberships and Locations**
+- **Anvortov123** is a member of **Fenbarven31**, **Barfentri2**, and **Bartovzun135**.
+- **Fenkaqui12** supplies **Rinventri21**.
+- **Daxzunvor34** supplies **Anvortov123** and **Fenoralex35**.
+### **Acquisitions**
+- **Pelsolfen13** acquired **Tribarpel10**, **Quinelfen22**, **Neltovyos24**, and **Venvoran23**.
+- **Lexbaran29** acquired **Pelrinfen14**.
+- **Daxzunvor34** acquired **Anvortov123**.
+- **Galvennel144** acquired **Tovbartov164**.",kept
+m14b_005,Solorapel113 supplies Rinquigal77.,"- Is funded by Lexyosven11.
+- Partners with Rinquigal77 and Galmiryos3.
+- Acquired Anmiryos30 and Daxvenzun24.
+- Works at Lextovyos21.
+- Partners with Rinquigal77 and Yosnelqui29.
+- Is a member of Yostrian60.
+14.
+**Rindaxgal111**:
+    - Funds Kayoska39 and supplies Rinquigal77.
+15.
+**Quipeldax8**:
+    - Acquired by Daxlexgal20 and Neltripel13.
+- Is a member of Daxtovbar14 and Rinquigal77.
+23.
+**Rinquigal77**:
+    - Acquired Daxrinrin192, Mirpeltov123.
+- Is a member of Zunbarsol167.
+- Is funded by Solorapel113 and supplies Solmirgal18.
+24.
+**Solmirgal18**:
+    - Acquired Katrivor1.
+- Partners with Rinquigal77 and Galmiryos3.
+- Is funded by Neltripel13 and Anmiryos30.",wrong_relation
+m14b_006,Vendaxzun173 works at Tovtribar175.,"**Founding and Leadership**:
+   - **Daxlexyos171** was founded by **Karinora168**, who also works at **Mirgalrin190** and is a member of **Yosdaxlex195**.
+- **Fenpelyos192** was founded by **Galnelfen138** and later acquired **Fendaxgal163** and **Tovtribar175**.
+- **Vorzunka174** was founded by **Fenpelyos192** and **Galquigal191**, and is funded by **Venvorpel185**.
+- **Fenoranel194** was founded by **Galpelrin187** and is funded by **Karinora168**.
+- **Galquigal191** acquired **Daxlexyos171**, **Vorzunka174**, **Tovtribar175**, and **Vorquiven176**.
+2.
+**Employment and Work Relationships**:
+   - **Karinora168** works at **Mirgalrin190**, which was founded by **Nelvorsol183** and acquired **Galpelrin187**.
+- **Vendaxzun173** works at **Tovtribar175**, and **Mirnelqui167** works at **Vendaxzun173** and is located in **Mirgalrin190** and **Solvoran87**.
+- **Galnelfen138** works at **Tovtribar175**, is located in **Fenoranel194**, and acquired **Nelvortov83**.
+- **Kayosnel118** works at **Galnelvor74**, and **Yosmirdax37** also works at **Galnelvor74**.
+3.
+**Partnerships**:
+   - **Fenrinqui93** partners with **Triyosyos184**, **Venmirrin172**, and **Vendaxzun173**.
+- **Mirgalrin190** partners with **Zungalan182** and **Kagalsol106**.
+- **Fenpelyos192** partners with **Andaxvor193**, **Kayosnel118**, and **Neltrian44**.
+- **Tovtribar175** partners with **Triyosyos184**, **Lexmirfen189**, and **Yoszunyos177**.
+4.
+**Funding and Supply Relationships**:
+   - **Daxlexyos171** is funded by **Mirmirrin178** and **Galquigal191**.
+- **Tovtribar175** is funded by **Triyosyos184**, **Venvorpel185**, and **Galquigal191**.
+- **Vendaxzun173** is funded by **Venvorpel185** and **Kagalsol106**.
+- **Kavorfen34** is funded by **Daxrinmir186**.
+- **Yoszunyos177** is funded by **Tovtribar175** and **Mirgalrin190**.
+- **Zungalan182** was founded by **Kagalsol106** and **Venkafen181**, and supplies **Venvorpel185** and **Mirnelqui167**.
+**Acquisitions**:
+   - **Pelvortov170** acquired **Fendaxgal163** and **Ansolmir165**.
+- **Galquigal191** acquired **Daxlexyos171**, **Vorzunka174**, **Tovtribar175**, and **Vorquiven176**.
+- **Nelvorsol183** acquired **Ansolmir165** and **Nelvortov83**.",kept
+m14b_007,Nelsolora124 supplies Tovmirqui100.,"It is also funded by **Lextovzun193** and **Zungalbar113**.
+- **Solfenyos115** partners with **Baryosbar116** and **Nelsolora124**, and is located in **Vorzuntov104**.
+It also supplies **Vorpeldax108** and **Pelyosyos120**.
+It is also a member of **Soltririn110**.
+- **Kaanlex121** was founded by **Venquifen99**, and is located in **Tovmirqui100** and **Pelyosyos120**.
+It supplies **Kalexbar119** and is a member of **Zunmirtov129**.
+- **Zungalbar113** is funded by **Yoskagal117**, and works at **Trigalzun44** and **Kalexbar119**.
+- **Zundaxmir125** is funded by **Kavoran105** and **Vorpeldax108**, and works at **Tovmirqui100** and **Trigalka112**.
+- **Trigalka112** is funded by **Pelkaqui9**, and works at **Fenlexora192** and **Tovmirqui100**.
+It acquired **Venquifen99** and **Solfenyos115**, and partners with **Rinkadax27** and **Zunmirtov129**.
+- **Pelkalex111** acquired **Anvorsol114**, and supplies **Kavoran105** and **Kalexbar119**.
+- **Nelsolora124** is founded by **Vorpeldax108**, and partners with **Solfenyos115** and **Nelsolora124**.
+It is located in **Pelnelbar179** and **Tritrigal50**.
+- **Tovpelrin127** was founded by **Anvorsol109**, and is a member of **Lexneltov161**.
+- **Tovmirqui100** is funded by **Vorzuntov104** and **Venquifen99**, and is located in **Mirvenora101**.
+- **Pelfenora188** is located in **Soltririn110**, and was founded by **Kaanlex121**.
+- **Quisoltov131** was founded by **Tovmirqui100**, and is a member of **Lexneltov161**.
+- **Barorayos106** was founded by **Kaandax102** and **Orayostov128**, and acquired **Peloraqui107**.
+- **Kaanlex121** is located in **Tovmirqui100** and **Pelyosyos120**, and is a member of **Zunmirtov129**.
+- **Pelyosyos120** is located in **Tovmirqui100**, and is funded by **Zungalbar113**.
+- **Lextovtov103** is funded by **Vorpeldax108** and **Kaandax102**, and acquired **Pelyosyos120**.
+- **Pelgalbar66** was founded by **Nelsolora124**, and works at **Quisoltov131**.
+- **Tovbarpel126** is located in **Vorzuntov104**, and is a member of **Solfenyos115**.
+- **Rinfendax84** partners with **Nelsolora124**.
+- **Kafenmir174** acquired **Kaanlex121**.
+- **Anvorsol109** supplies **Yoskagal117**.
+- **Vorgalpel123** works at **Tovmirqui100**.
+- **Oravortri130** is funded by **Vorpeldax108**.
+- **Kavoran105** works at **Venoraan29**.
+- **Rinfendax84** partners with **Nelsolora124**.
+- **Zunmirtov129** is funded by **Oramirbar63**.
+- **Anvorsol109** supplies **Yoskagal117**.
+- **Vorgalpel123** works at **Tovmirqui100**.
+- **Oravortri130** acquired **Kalexbar119**.
+- **Yoskagal117** is funded by **Lextovzun193**.
+- **Pelgalbar66** was founded by **Nelsolora124**.
+- **Trigalka112** works at **Tovmirqui100**.
+- **Peloraqui107** is funded by **Tovpelrin127**.
+- **Anvorsol109** was founded by **Kalexbar119**.
+- **Nelsolora124** is located in **Tritrigal50**.
+- **Soltririn110** partners with **Daxbargal134**.
+- **Peloraqui107** was founded by **Barsoltov65**.
+- **Quisoltov131** was founded by **Tovmirqui100**.
+- **Katovgal86** acquired **Kavoran105**.",absent
+m14b_008,Neltovmir7 supplies Trigalyos131.,"2.
+**Funding Relationships**:
+   - **Neltovmir7** is funded by **Orakatov21**, and **Quitovora133** is funded by **Anantov4**.
+- **Zuntribar26** is funded by **Zunmirven23**, and **Zunmirven23** is funded by **Fenvendax13**.
+- **Fenvendax13** acquired **Pelmirzun163**.
+- **Ventripel19** acquired **Trigalyos131**.
+- **Galvorora22** acquired **Zunmirven23**.
+- **Neltovmir7** acquired **Fensolpel3**.
+4.",absent
+m14b_009,Galkapel117 is funded by Galoradax131.,"It was acquired by **Yoslexnel130** and is funded by **Solvenqui119**.
+Tovoralex126 is located in **Fenlexven63** and partners with **Galoradax131**.
+- **Fenzungal123** is a significant entity that acquired **Fenlexven63** and **Nelmirtri116**, and is a member of **Zuntrivor118**.",absent
+m14b_010,Vororabar62 was founded by Anvenan43.,"This complex network of entities reveals a highly interconnected community with a mix of ownership, employment, location, partnerships, and supply relationships.
+Here's a summary of the key relationships and structures:
+
+### **Foundations and Founders**
+- **Anbarmir58** founded **Fensolmir16**, **Yoszuntri65**, and **Anvenan43**.
+- **Zunbartri41** was founded by **Lexzunlex55** and later acquired **Mirannel44**.
+- **Yoszuntri65** was founded by **Lexzunlex55** and **Lexlextri197**.
+- **Kadaxmir149** was founded by **Pelvensol49** and **Vororabar62**.
+- **Soltrimir61** was founded by **Yoszuntri65** and later acquired **Trimirtri64** and **Yosrinyos33**.
+- **Rinmirgal37** works at **Solrinyos53**.
+- **Anvenan43** works at **Zunbartri41** and is a member of **Zundaxtov166**.
+### **Partnerships**
+- **Anbarmir58** partners with **Rinpelmir34**.
+- **Rinpelmir34** partners with **Daxrintri54**, **Nelkaqui52**, and **Yoszuntri65**.
+- **Vororamir57** partners with **Vororabar62**, **Yoszuntri65**, and **Katriqui188**.
+- **Nelrinora74** partners with **Nelsoltri40**.
+- **Quiangal59** supplies **Trivenka50** and **Anbarmir58**.
+- **Nelkaqui52** supplies **Vororabar62** and **Rinmirgal37**.
+- **Orabarrin47** supplies **Trimirtri64** and **Solgalnel51**.
+- **Peldaxlex42** supplies **Quikaora142**, **Orabarrin47**, and **Vororamir57**.
+- **Vororabar62** supplies **Trimirka63**, **Nelringal35**, and **Trimirmir56**.
+- **Rinfentov60** acquired **Trimirmir56** and supplies **Solgalnel51**.
+- **Tovrinzun36** is funded by **Nelringal35**.
+- **Vororabar62** is funded by **Anvenan43** and **Soltrimir61**.
+- **Anvenan43** is funded by **Quiangal59**.
+- **Trimirmir56** is funded by **Nelsoltri40**, **Vororabar62**, and **Quisolbar48**.
+- **Quiangal59** is funded by **Lexzunlex55**.
+- **Quisolbar48** is funded by **Zunlexqui45**.
+- **Kadaxmir149** is funded by **Vororabar62**.
+- **Mirannel44** is funded by **Yoszuntri65**.
+### **Memberships**
+- **Tovorazun46** is a member of **Mirannel44**.
+- **Rinmirgal37** is a member of **Vororabar62**.
+- **Zundaxtov166** is a member of **Pelvensol49**.",wrong_relation
+m14b_011,Nelgalqui164 acquired Venzunqui139.,"**Nelfennel141** is a significant entity, founded by **Anringal137**, and is funded by **Ventrilex134** and **Barzunven158**.
+It supplies **Soloramir142** and **Yostrisol170**, and works at **Nelgalqui164**.
+4.
+**Nelgalqui164** is a central hub, working with **Soltovpel160**, **Solmirvor157**, **Yosgalsol152**, and **Triyosan136**.
+It is funded by **Lextovtov162**, **Galkadax151**, and **Nelfennel141**, and is a member of **Rintrivor132**.
+5.
+**Soltovpel160** is a key player, working at **Oraoragal138**, and being funded by **Soltovpel160** and **Nelgalqui164**.
+It partners with **Soloramir142**, **Solsolvor159**, and **Soltovpel160**, and supplies **Tovgalpel39** and **Orarinpel163**.
+8.
+**Galkadax151** is a major entity, acquiring **Antovan181**, **Anvorsol153**, and **Barzunven158**, and being funded by **Solsolvor159** and **Nelgalqui164**.
+It partners with **Barvensol148**, **Solsolvor159**, **Yoslexven38**, and **Triyosan136**, and is located in **Nelfennel141** and **Quidaxtov102**.
+10.
+**Solmirvor157** is a central entity, funded by **Galkadax151**, **Nelgalqui164**, and **Solsolvor159**, and is acquired by **Yosgalsol152**.
+It partners with **Soloramir142**, **Solsolvor159**, and **Fenvorbar120**, and is funded by **Vorfendax149**.",absent
+m14b_012,Lextovdax68 partners with Pelnelsol17.,"- Is located in **Yosbartri98**.
+- Funded by **Lextovdax68** and **Trizunrin97**.
+- Founded **Galyosfen76** and **Trizunrin97**.
+- Supplies **Katriyos75**.
+- Partners with **Quizunqui50**, **Lextovdax68**, and **Pelnelsol17**.
+10.
+**Lextovdax68**:
+    - Funded by **Nelvorbar87**.
+- Partners with **Pelnelsol17**, **Orayosqui113**, and **Solgaltov67**.
+- Located in **Peltrilex72**.
+- **Yospelbar81** is a key location for **Galansol95**, **Barsolsol73**, and **Yosmirora89**.
+- **Peltrilex72** is a central location for **Pelvenfen160**, **Lextovdax68**, and **Yospelbar81**.
+- **Katriyos75** is a hub for **Solantri69**, **Barsolsol73**, and **Kavorka92**.",kept
+m14b_013,Solquifen63 was founded by Soloraan95.,"**Solgalora112**:
+   - **Funded by** Nellexmir108.
+- **Acquired by** Soloraan95.
+- **Founded** Anrinfen120 and **founded** Barvenpel121.
+3.
+**Soloraan95**:
+   - **Acquired** Solgalora112, Orayosora64, and **works at** Kadaxbar133.
+- **Founded** Bartovora100 and **founded** Solquifen63.
+- **Partners with** Vennelven129.
+- **Member of** Daxdaxzun109.
+- **Partners with** Soloraan95.
+15.
+- **Memberships** are also prevalent, with entities like Lexvorven127, Peltrivor114, and Kaorabar110 being members of various groups.
+- **Founding** is a key theme, with entities like Soloraan95, Bartovora100, and Anrinfen120 founding other entities.
+This network reflects a complex, interdependent system where entities collaborate, fund, and acquire one another, forming a web of relationships that spans multiple domains.",kept
+m14b_014,Lexlextov70 is a member of Daxtovka170.,"2.
+**Partnerships**:
+   - **Lexlextov70** partners with **Angalvor96** and **Barkaven81**.
+- **Tovtrilex76** partners with **Trioravor67** and **Quifenfen37**.
+- **Zunyosdax69** funds **Fennelfen151**.
+- **Daxtovka170** funds **Mirmirsol5** and **Miranan2**.
+- **Nelyoslex71** is funded by **Daxoratov122** and **Barvorven174**.
+- **Bargalpel87** works at **Venanbar80**.
+- **Lexlextov70** works at **Mirnelka77**.
+- **Rinkavor113** works at **Tovtrilex76**.
+- **Bargalpel87** is a member of **Lexdaxqui0**.
+- **Daxtovka170** is located in **Antriqui158** and is a member of **Barvoryos85**.
+This interconnected community demonstrates a complex web of relationships, with multiple entities acting as both funders, employers, partners, and acquirers.",absent
+m14b_015,Rinnelvor13 partners with Pellexgal109.,"- **Quidaxtov102** is funded by **Quirinmir113**.
+- **Pellexgal109** is funded by **Anpelgal115**, **Lexpelbar168**, and **Karinven126**.
+- **Lexpelbar168** is funded by **Zundaxbar130** and **Lexzunmir116**.",absent
+m14b_016,Tovgalpel39 partners with Nellexrin40.,"2.
+**Daxgalka37** is funded by **Nellexrin40**, located in **Fenyoska53**, and acquired **Tovgalpel39**.
+It is also a member of **Kagaldax33** and works at **Triyossol58**.
+**Triyossol58** works at **Bargalqui47**, is funded by **Trivorka51**, and partners with **Mirkaan45**.
+**Trivorka51** was founded by **Daxgalka37** and is a member of **Nellexrin40**.
+4.
+**Bargalqui47** is located in **Tovgalpel39**, works at **Mirkaan45**, and is acquired by **Nelvenqui43**.
+It is also funded by **Vorkaora34**, which was founded by **Bargalqui47** and **Oranelzun89**.
+6.
+**Zunkalex52** is funded by **Daxkatov121** and **Tovgalpel39**, partners with **Kapelzun62**, **Pelorapel35**, and **Tovvenlex46**, and works at **Fenyoska53** and **Kaanqui41**.
+7.
+**Mirkaan45** partners with **Triyossol58**, **Nellexrin40**, and **Pelorapel35**, is funded by **Nelvenqui43** and **Kapelzun62**, and is located in **Zunlexbar50**.
+8.
+11.
+**Pelorapel35** was founded by **Lextovbar63**, is a member of **Yoslexven38**, **Fenzunfen54**, and **Triyossol58**, and acquired **Tovgalpel39**.
+12.
+13.
+**Tovgalpel39** is located in **Tovvenlex46**, works at **Solzunqui57**, **Lexpelbar168**, and **Pelorapel35**, and is funded by **Nelvenqui43**.
+14.
+16.
+**Daxlextov60** was founded by **Yossolnel2** and **Triyossol58**, is funded by **Kagaldax33**, and works at **Tovgalpel39**.
+17.",absent
+m14b_017,Mirtridax32 supplies Fenrinqui93.,"- **Tovdaxbar12** founded **Andaxzun17** and **Tovzundax77**.
+- **Mirtridax32** was founded by **Rinyosan9** and **Rinquizun22**.
+- **Nellexmir2** was founded by **Andaxzun17** and **Nelsolan25**.
+- **Venbarqui31** is a key supplier and member of multiple entities, including **Daxtribar7**, **Tovdaxbar12**, and **Tovmirrin18**.
+- **Galnelrin16** works at **Tovzundax77** and **Nelsolan25**, and is funded by **Mirtridax32**.
+- **Rinanbar28** is located in **Pelvenka19**, works at **Quisolfen27**, and is a member of **Fengalsol11** and **Tovdaxbar12**.
+- **Pelpelgal30** is a member of **Rinfenan6**, **Barsolka169**, and **Mirvenbar103**, and is funded by **Tridaxsol24** and **Lexsoltov20**.
+### **Workplaces and Locations**
+- **Tovzundax77** is located in **Zuntovdax1**, and is funded by **Mirtridax32**.
+- **Galnelfen138** is a location for **Triyoszun13** and is supplied by **Galnelrin16**.
+- **Kayosnel118** is where **Galanora10** is located.
+- **Pelvenka19** is a hub for **Rinanbar28**, **Barsolka169**, **Fenrinqui93**, and **Nelrinqui8**.
+### **Funding and Support**
+- **Tovmirrin18** funds **Rinfenan6** and partners with **Nelvortov83**.
+- **Pelpelgal30** is a member of **Rinfenan6**, **Barsolka169**, and **Mirvenbar103**.
+- **Fenrinqui93** is a member of **Andaxzun17** and **Nelrinqui8**.
+### **Acquisitions and Ownership**
+- **Tribartri21** acquired **Tridaxsol24**.",absent
+m14b_018,Yosfenmir76 is located in Rinyosnel79.,"- **Tovsolpel66** is located in **Mirsolbar72**.
+- **Rinyosnel79** was founded by **Mirsolbar72**.
+2.
+5.
+**Nelantov94**:
+   - A member of **Mirsolbar72**, **Rinyosnel79**, **Solsolqui84**, and **Quipelsol81**.
+- Partners with **Yosfenan70**, **Venvensol78**, and **Lexpelfen92**.
+6.
+**Yosfenan70**:
+   - A member of **Rinyosnel79**.
+- Funded by **Yosvenyos82** and **Daxtrizun90**.
+- Located in **Yosfenmir76**.
+- Partners with **Nelantov94**, **Lexlexfen73**, and **Quivenmir96**.
+9.
+**Lexlexfen73**:
+   - A member of **Rinyosnel79**.
+- Funded by **Galnelmir71**.
+**Quivenmir96**:
+    - A member of **Quipelsol81**, **Lexpelbar168**, and **Quipelsol81**.
+- Partners with **Yosfenmir76**, **Venvensol78**, **Triorayos80**, and **Vorlexan135**.
+- Funded by **Vornelrin188** and **Quisoldax77**.
+**Vorrinsol85**:
+    - Funded by **Pelpelmir91**.
+- Acquired **Rinyosnel79**.
+- Partners with **Oratovdax93** and **Lexpelbar168**.",absent
+m14b_019,Anlexven18 partners with Zunnelan19.,"- **Zunvenfen4** is funded by **Nelnelvor94**.
+- **Yoskalex28** is funded by **Zunnelan19**.
+- **Triyosvor7** is funded by **Voryoska2**.
+- **Voryosyos6** works at **Yoszunvor31** and **Katrisol14**.
+- **Rinbarvor29** works at **Zunnelan19**, **Yostovzun5**, and **Trisolka15**.
+- **Lexvorlex21** is located in **Barbarora118**.
+- **Mirtovsol30** is located in **Anlexven18**.
+- **Lexlextov0** is located in **Venzunnel3** and **Nellexmir108**.",absent
+m14b_020,Daxbargal134 was founded by Nelzunvor81.,"- **Pelfenora188** was founded by **Kaanlex121** and acquired **Ventovlex49**, **Venvorgal58**, and **Vororatri64**.
+- **Daxbargal134** was founded by **Nelzunvor81** and acquired **Baryosbar116** and **Fenquipel47**.
+2.
+**Funding and Partnerships**:
+   - **Lexantov52** is funded by **Lexnelyos43** and **Solrinbar36**, and is a member of **Galtrian48** and **Daxbargal134**.
+- **Zungalven35** is funded by **Miryosyos165** and **Solrinbar36**, and is a member of **Angalqui144**.",kept
+m14b_021,Kapelan61 is a member of Mirtovtri174.,"2.
+**Zunvenyos146** was founded by **Yostrizun175**, is located in **Tovvenqui170**, and is a member of **Kapelan61**.
+It works at **Oratovzun187**, partners with **Lexdaxyos81**, and supplies **Baranrin43**.
+3.
+**Kapelan61** is a member of **Galfenyos64** and **Mirtovtri174**, and is funded by **Tripelyos55**.
+It is also a member of **Venpeltov39**.
+11.
+**Gallexven47** is funded by **Kapelan61**, partners with **Tripelyos55** and **Kabarsol58**, and was founded by **Nelsolvor41**.
+12.",kept
+m14b_022,Barpelvor106 is funded by Peltovka123.,"**Tovvorbar117** is a central entity that acquired **Vorvenpel100**, which is a member of **Nelyosora131**.
+**Tovvorbar117** also funds **Barpelvor106** and **Tovorazun114**, and supplies **Quiyospel129**.
+2.
+**Vorvenpel100** is funded by **Quibartov45** and **Peltovka123**, and is located in **Fenvorka128**, which is funded by **Anoraven175** and **Rinyosqui108**.
+**Fenvorka128** partners with **Vorvenpel100** and **Vorquiqui104**, and acquired **Barrintri166** and **Barpelvor106**.
+3.
+**Barpelvor106** was founded by **Vorpelmir118** and is located in **Fenvorka128**.
+It is funded by **Peltovka123** and works at **Vorquiqui104**.
+**Barpelvor106** is a member of **Rinyosqui108** and **Nelyosora131**.
+4.
+**Peltovka123** is funded by **Vorvenpel100** and partners with **Vorquiqui104**.
+It is located in **Mirpelka47**, which is funded by **Rinbarrin134** and **Lexkabar115**, and is located in **Nelyosora131**.
+**Nelquiyos101** founded **Tovrinan119** and **Nellextri125**, and partners with **Neltritov110** and **Nelsolan130**.
+**Neltritov110** is located in **Kanelven36** and supplies **Peltovka123** and **Vorvenpel100**.
+8.",absent
+m14b_023,Daxtriora188 supplies Trisolpel117.,"- **Quigaldax111** was founded by **Barvenmir116** and later acquired by **Quizunvor125**.
+- **Daxtriora188** was founded by **Yossolgal127**.
+- **Trisolpel117** was founded by **Quitovora103** and **Vennelan23**.
+- **Zunoraka138** was founded by **Nelmiran122**.
+- **Daxgalyos101** was founded by **Zunzunyos118** and **Yosvendax5**.
+### Supply Chains
+- **Solrinfen123** supplies **Kalexven107**, **Daxtriora188**, and **Quipeldax156**.
+- **Quitovora103** supplies **Barkagal109**.
+- **Galtrifen64** supplies **Lexanpel114**.
+- **Daxtriora188** supplies **Solrinfen123**.
+- **Quitovtov126** supplies **Tovtriora105**, **Vorsolven119**, and **Daxtriora188**.
+- **Trivendax102** supplies **Mirvennel104**, **Lexanpel114**, and **Oraventri108**.
+- **Kalexven107** supplies **Miryosrin99**.
+### Partnerships
+- **Trisolpel117** partners with **Solzunyos110**, **Tovquinel130**, and **Lexanpel114**.
+- **Miryosrin99** partners with **Tovanven112**, **Yossolgal127**, **Yosyostri128**, and **Fensolqui100**.
+- **Fensolqui100** partners with **Lexanpel114**, **Trisolpel117**, and **Quizunvor125**.
+- **Tovquinel130** partners with **Yosyostri128**, **Lexanpel114**, and **Solmiran115**.
+- **Yosyostri128** partners with **Miryosrin99** and **Tovquinel130**.
+- **Solmiran115** partners with **Oraventri108**, **Trisolpel117**, and **Tovtriora105**.
+- **Vorsolven119** partners with **Trisolpel117** and **Solpeltov113**.
+- **Trivendax102** partners with **Pellexan171**, **Oraventri108**, and **Vennelan23**.",absent
+m14b_024,Oravortri130 was founded by Trigalka112.,"- **Zungalbar113** is funded by **Yoskagal117**, and works at **Trigalzun44** and **Kalexbar119**.
+- **Zundaxmir125** is funded by **Kavoran105** and **Vorpeldax108**, and works at **Tovmirqui100** and **Trigalka112**.
+- **Trigalka112** is funded by **Pelkaqui9**, and works at **Fenlexora192** and **Tovmirqui100**.
+It acquired **Venquifen99** and **Solfenyos115**, and partners with **Rinkadax27** and **Zunmirtov129**.
+- **Barsoltov65** supplies **Kavoran105** and was founded by **Kaandax102**.
+- **Kalexbar119** is funded by **Pelkalex111**, and works at **Trigalka112** and **Kaanlex121**.
+- **Pelkalex111** acquired **Anvorsol114**, and supplies **Kavoran105** and **Kalexbar119**.
+- **Vorzuntov104** is funded by **Pelnelbar179**, and is a member of **Kaanlex121**.
+It acquired **Oravortri130** and **Kavoran105**.
+- **Oravortri130** is funded by **Vorpeldax108** and **Zundaxmir125**, and is a member of **Soltririn110**.
+- **Soltririn110** is a member of **Daxpelrin4**, and was founded by **Mirvenora101**.
+- **Kafenmir174** acquired **Kaanlex121**.
+- **Oravortri130** was founded by **Trigalka112**, and acquired **Kalexbar119**.
+- **Soltridax153** is a member of **Venquifen99**.
+- **Kagalbar79** partners with **Trigalka112**.
+- **Orapelnel91** partners with **Zunmirtov129**.
+- **Vorgalpel123** works at **Tovmirqui100**.
+- **Oravortri130** is funded by **Vorpeldax108**.
+- **Daxsolka122** was founded by **Zundaxmir125**.
+- **Zunmirtov129** is a member of **Soltririn110**.
+- **Oravortri130** was founded by **Trigalka112**.
+- **Pelnelbar179** supplies **Oravortri130**.
+- **Kavoran105** works at **Venoraan29**.
+- **Vorgalpel123** works at **Tovmirqui100**.
+- **Oravortri130** acquired **Kalexbar119**.
+- **Vorgalpel123** acquired **Zundaxmir125**.
+- **Barorayos106** was founded by **Kaandax102**.
+- **Daxsolka122** works at **Trigalka112**.
+- **Nelvormir156** was founded by **Peloraqui107**.
+- **Pelgalbar66** was founded by **Nelsolora124**.
+- **Trigalka112** works at **Tovmirqui100**.
+- **Peloraqui107** is funded by **Tovpelrin127**.
+- **Orapelnel91** partners with **Zunmirtov129**.
+- **Soltririn110** is a member of **Oravortri130**.
+- **Peloraqui107** was founded by **Barsoltov65**.
+- **Zunmirtov129** is funded by **Anvorsol114**.
+- **Trigalka112** partners with **Rinkadax27**.
+- **Kaandax102** works at **Pelyosyos120** and **Vorpeldax108**.",kept
+m14b_025,Fenmirrin52 acquired Tovnelan65.,"- **Trivenrin74** partners with **Lextovan55**, **Mirvenmir101**, **Lexzunnel143**, and **Quiquibar151**.
+- **Fenmirrin52** partners with **Venlexrin61**, **Yostovnel133**, and **Mirlexora40**.
+- **Mirfenqui33** supplies **Fenmirnel53** and is a member of **Mirlexora40**.
+- **Katovzun36** acquired **Yosoraora37** and was founded by **Oraquiora38**.
+- **Tovorasol64** acquired **Galtripel39** and **Fenmirrin52**.
+5.
+- **Tovrinrin41** is located in **Tovorasol64** and is a member of **Yosoraora37**.
+- **Galgalqui56** is located in **Tovnelan65** and **Galtovtri35**.
+- **Rinanyos88** was founded by **Galtovtri35** and is located in **Rinanyos88**.
+**Other Key Entities and Relationships**:
+   - **Pelsolrin45** supplies **Soltovven75**, **Lextriven59**, and **Fenmirnel53**.
+- **Quifensol54** supplies **Fenmirrin52** and is funded by **Mirlexora40**.
+- **Anvorqui57** was founded by **Katovzun36** and is supplied by **Angalka63** and **Galgalqui56**.
+- **Yosoraora37** is located in **Solkapel34** and **Venlexrin61**.
+- **Tovnelan65** is located in **Rinanyos88** and is a member of **Tovnelan65**.
+This network demonstrates a complex and dynamic interplay of entities, with multiple layers of relationships that span across founding, funding, partnerships, employment, and acquisitions.",absent
+m14b_026,Pelvenfen160 is a member of Quidaxtri96.,"- **Barsolsol73** was founded by **Pelquizun66**, and **Ansollex91** was founded by **Galyosfen76**, **Lextovdax68**, and **Kavorka92**.
+- **Galansol95** is located in **Quidaxtri96**, and **Daxzunmir70** was founded by **Galansol95**.
+### **Funding and Financial Relationships**
+- **Solgaltov67** is funded by **Yospelbar81**, **Kavorka92**, and **Nelvorbar87**, and also supplies **Ansollex91** and **Solnelyos86**.
+- **Kavorka92** is funded by **Zunbarbar71**, **Solyospel74**, and **Trivorrin88**, and also founded by **Quizunsol82** and **Trivorrin88**.
+- **Anfenqui83** is funded by **Quidaxtri96**, **Oraoraka77**, and **Kavorka92**.
+### **Partnerships and Collaborations**
+- **Kagalan78** partners with **Lexdaxsol93**, **Yosbartri98**, and **Quirinlex79**, and is a member of **Orarinyos187** and **Galansol95**.
+- **Mirdaxnel94** partners with **Yosbartri98**, **Solyospel74**, and **Peltrilex72**.
+- **Quidaxtri96** partners with **Katriyos75**, **Lextovdax68**, and **Pelvenfen160**.
+- **Trivorrin88** partners with **Lextovdax68**, **Oraoraka77**, and **Katriyos75**.
+### **Locations and Memberships**
+- **Yosmirora89** is located in **Mirdaxnel94** and **Solyospel74**.
+- **Mirdaxnel94** is a member of **Solyospel74**, and **Galansol95** is located in **Quidaxtri96**.
+- **Ansollex91** is located in **Anfenqui83** and **Daxpeltov45**.
+- **Quizunsol82** acquired **Galyosfen76**, **Solnelyos86**, and **Kavorka92**.
+- **Quidaxtri96** acquired **Oraoraka77**, **Lexdaxsol93**, and **Katriyos75**.
+- **Trivorrin88** acquired **Fenanrin80** and **Daxzunmir70**.",wrong_relation
+m14b_027,Galfenvor148 partners with Daxfenmir122.,"Here's a summary of the key points:
+
+1.
+**Foundations and Acquisitions**:
+   - **Galoravor71** is a central figure, having founded **Rinyostov48**, **Galfenvor148**, and **Yosvorora33**, and acquiring **Ventovan180**.
+- **Mirfentov133** is a major entity, having acquired **Annelora139**, **Yoskarin143**, **Venkabar155**, and **Antovnel154**, and being founded by **Venmirka156**.
+4.
+**Funding and Supplies**:
+   - **Galfenvor148** is funded by **Vororabar149** and supplies **Yoskarin143**.
+- **Mirfentov133** supplies **Annelora139**, **Tribarlex134**, and **Barsolyos161**.
+- **Rintovlex52** is located in **Zuntovtov140** and is a member of **Yoskarin143**.
+- **Quikanel136** is a member of **Galfenvor148** and **Barsolyos161**.
+In summary, this community is a web of interconnected entities with a complex structure of ownership, partnerships, and locations, centered around key hubs like **Galoravor71**, **Mirfentov133**, and **Barsolyos161**, with many entities functioning as both funders and suppliers within the network.",absent
+m14b_028,Orabarora70 is a member of Galyoszun82.,"- Acquired by **Tovsollex92**.
+- A member of **Mirtrigal83** and **Galyoszun82**.
+- Founded by **Ankabar76**.
+**Oraanka87**:
+   - Funded by **Triyospel71**, **Tritovpel96**, and **Rinyosnel90**.
+- Located in **Andaxnel68**, **Quitrimir73**, and **Galyoszun82**.
+- Acquired by **Anyosqui97**.
+- A member of **Galyoszun82** and **Rindaxgal81**.
+7.
+- Partners with **Vennelqui86**.
+- Located in **Galyoszun82**.
+9.
+- Located in **Oraanka87** and **Trisolyos77**.
+- Funded by **Galyoszun82**.
+12.
+**Zunyoslex67**:
+    - Founded by **Rinyosnel90** and **Venpelsol176**.
+- Located in **Tovsollex92** and **Galyoszun82**.
+- Partners with **Rinanzun85**.
+**Venzundax98**:
+    - Founded by **Rinkagal93**.
+- Located in **Galyoszun82** and **Mirkanel130**.
+- Funded by **Tovtovven78**.",absent
+m14b_029,Zunvorpel99 was founded by Rinlexlex127.,"- **Mirpeltov123** was founded by **Quimiryos119** and is located in **Nelfenpel125**.
+- **Zunvorpel99** was founded by **Rinlexlex127** and supplies **Barsolyos116**.
+- **Lexsoldax157** was founded by **Soltriora121**, who was in turn founded by **Zunvorpel99**.
+- **Soldaxfen128** was founded by **Daxpelbar112** and is funded by **Pelmirvor131**.
+**Funding Relationships**:
+   - **Rinrinka102** is funded by **Mirpeltov123** and is a member of **Rindaxgal111**.
+- **Rinlexlex127** is funded by **Tovventri96** and **Nelfenpel125**.
+- **Andaxbar184** is funded by **Soldaxfen128** and supplies **Rinlexlex127**.
+- **Nelfenpel125** is funded by **Quimiryos119** and works at **Lexsolka124**.
+3.
+**Membership and Employment**:
+   - **Solorapel113** is a member of **Zunvorpel99**, works at **Katovbar114**, and supplies **Pelmirmir117**.
+- **Katovbar114** is located in **Mirpeltov123**, is funded by **Nelfenpel125**, and is a member of **Quilextri10** and **Trigalven71**.
+- **Tovzunyos44** partners with **Soltriora121**.
+- **Rinlexlex127** partners with **Orakaora130** and **Barsolyos116**.
+5.
+- **Trizunyos103** was founded by **Rintrika118** and is located in **Anpelven106**.
+- **Yoskazun83** is located in **Rinlexlex127** and founded **Daxanyos120**.
+6.",kept
+m14b_030,Nelvengal173 partners with Daxbarnel48.,"- **Nelfentri10** was founded by **Voryosora32** and is located in **Soltovven29**.
+- **Nelvengal173** was founded by **Rinlexyos147** and **Barangal6**.
+- **Kalextri21** was founded by **Nelfenyos135** and is located in **Yosvorvor27**.
+- **Trigaldax20** is funded by **Nelfentri10** and **Miranlex26**.
+- **Voryosora32** is funded by **Nelvengal173** and **Orayostov8**.
+### **Employment and Work Relationships**
+- **Lexnelvor100** works at **Rinlexyos147** and is located in **Nelmirrin85**.
+- **Nelfenyos135** partners with **Tripelyos177** and **Tovnelan65**.
+- **Kamiryos17** partners with **Trigaldax20**, **Nelvengal173**, and **Ananan185**.
+- **Barangal6** partners with **Yostovnel133** and **Trimirzun12**.
+- **Nelvengal173** partners with **Daxbarnel48** and **Anfenpel46**.
+### **Acquisitions**
+- **Tovyossol18** acquired **Zunlexqui5** and **Triquitov24**.
+- **Zundaxgal4** acquired **Trigaldax20**.
+- **Fentovvor62** acquired **Nelvengal173**.
+- **Triyosrin43** acquired **Nelfenyos135**.
+- **Kamiryos17** is a member of **Kalextri21** and **Venoralex28**.
+- **Nelvengal173** is a member of **Yospelzun58**.
+- **Lexdaxpel156** is a member of **Lexnelvor100**.
+- **Nelvorrin2** is located in **Kalextri21**.
+- **Zunannel7** is located in **Nelvengal173**.
+- **Zunnellex136** is located in **Nelvengal173**.
+### **Conclusion**
+This community is a dense web of interdependent entities, with **Triquitov24**, **Barangal6**, **Nelfentri10**, and **Vortrigal22** playing pivotal roles in founding, funding, and connecting various entities.",kept
+m14b_031,Anrinrin21 is located in Lexquipel2.,"- **Vorlexrin30** partners with **Oraoraan6** and **Soltriqui4**.
+- **Rinangal20** partners with **Lexquipel2**, **Soltriqui4**, and **Vorquika101**.
+- **Vorsolrin26** partners with **Pelnelan38** and **Fenrinbar19**.
+- **Yoslexgal25** works at **Vorlexrin30**.
+- **Tovventri1** works at **Anrinrin21**.
+- **Anrinrin21** is located in **Lexquipel2**.
+- **Fensolmir16** is located in **Yoslexgal25**.
+- **Galbaran17** is funded by **Daxrinzun15**, **Trinelsol32**, and **Zundaxtov166**.
+- **Yosyoska0** is funded by **Lexquipel2**, **Vorsolrin26**, and **Soltriqui4**.
+- **Fensolmir16** is funded by **Zunpelmir29**, **Angalgal10**, and **Zundaxtov166**.
+- **Angalgal10** is funded by **Vorquika101**, **Zundaxtov166**, and **Ringaltov27**.
+- **Daxrinzun15** is located in **Kamirpel14** and is supplied by **Fensolmir16** and **Anrinrin21**.
+- **Ankaka11** supplies **Daxrinzun15**, **Kaanfen7**, and **Rinangal20**.
+- **Rinangal20** supplies **Kaanfen7**, **Kaanfen7**, and **Yoskaan23**.
+- **Kaanfen7** supplies **Galbaran17** and **Anrinrin21**.
+- **Kanelora22** supplies **Fensolmir16**, **Vorlexrin30**, and **Nelanyos8**.
+- **Yoslexgal25** supplies **Pelzunsol82** and **Anrinrin21**.
+- **Vorsolrin26** supplies **Tovventri1** and **Kamirpel14**.
+- **Lexquipel2** supplies **Angalgal10** and is funded by **Kanelora22** and **Yoskaan23**.
+### **Other Key Relationships**
+- **Nelquitri5** works at **Quidaxan144**, **Peldaxlex42**, and **Barpelpel13**.",kept
+m14b_032,Tovyosnel0 partners with Solanan23.,"- **Tovzungal18** acquired Orapelmir29 and Tribarqui172, and is funded by Lexgalfen14.
+It was founded by Solanan23 and Venmirpel5.
+- **Oranelzun89** was founded by Kaanqui41 and Solanan23, is located in Daxyostri111 and Yosmirdax129, and is funded by Vorkaora34, Zunsollex3, and Nelvorzun11.
+- **Venmirpel5** is located in Kayosven145, founded by Yosmirsol26 and Ventrizun68, and partners with Tovoravor1 and Tovoravor1.
+- **Nelvorzun11** is a member of **Venmirpel5**, works at **Bardaxzun6**, and is located in **Daxbaryos21**.
+- **Tovyosnel0** is a member of **Lexmirrin30**, **Nelquiyos9**, and **Nelvorzun11**, and partners with **Solanan23**, **Barquitov27**, and **Bargalqui12**.
+3.
+4.
+**Funding and Supply Chains**:
+   - **Daxvenka15** supplies **Oranelzun89**, **Tovyosnel0**, and **Vorlexan135**.
+- **Soltovven16** is funded by **Yosanmir61**, **Nelvorzun11**, and **Barpelora144**, and is a member of **Pelzunfen97**.",kept
+m14b_033,Oraoragal21 partners with Antrian82.,"- **Vorvorgal20** was founded by **Barzunka78**.
+- **Antrian82** was founded by **Tritovsol86** and is located in **Vormirbar84**.
+- **Lexsolan180** was founded by **Kakaan74**.
+- **Solzundax11** was founded by **Barzunka78**.
+- **Antrian82** was also founded by **Rinvortri68** and **Pelbarora26**.
+- **Solsolka73** was founded by **Pelkadax85** and **Orazunvor87**.
+- **Tritovsol86** was founded by **Tritovsol86** (self-founded?).
+- **Oraoragal21** was founded by **Anyosora97** and **Anquimir70**.
+- **Solrinbar154** was founded by **Tovorazun49**.
+- **Tovlexzun98** partners with **Mirvenvor176**, **Anquimir70**, and **Vornelpel72**.
+- **Solsolka73** partners with **Pelpelpel91**, **Antrian82**, and **Orazunvor87**.
+- **Solzuntri93** partners with **Quidaxmir88** and **Kavorpel76**.
+- **Fendaxdax75** partners with **Fenfenlex45**, **Antrian82**, and **Tovorazun49**.
+### **Employment and Work Locations**
+- **Solsoltri77** works at **Anyosora97** and **Tritovsol86**.
+- **Soltovyos120** is located in **Galdaxpel69**.
+- **Antrian82** is located in **Vormirbar84** and **Fendaxdax75**.
+- **Vormirbar84** is located in **Fendaxdax75**.
+- **Yoskaqui90** is located in **Tovlexzun98**.
+- **Oraoragal21** is located in **Pelpelpel91**.
+- **Solzuntri93** is located in **Anquimir70**.
+- **Tovzundax172** acquired **Rinmirzun188**.
+- **Neldaxfen58** acquired **Antrian82**.
+- **Fenoraan67** acquired **Lextovan92** and **Lexsolan180**.
+- **Oraoragal21** acquired **Pelpelpel91**.
+- **Solsolka73** acquired **Pelgalrin66**.
+- **Pellexka71** is a member of **Pelgalrin66**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Solzundax11** is a member of **Kavorpel76**.
+- **Fenoraan67** supplies **Lextovan92**.
+- **Antrian82** supplies **Rinoradax32**.
+- **Peltovbar80** supplies **Quidaxmir88**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.
+- **Pelgalrin66** is a member of **Lexrinrin79**.
+- **Antrian82** is a member of **Barzunka78** and **Daxrinmir89**.
+- **Vormirbar84** is a member of **Tovbaran156**.",absent
+m14b_034,Venfenven60 is a member of Oraorazun76.,"- **Tripelqui64** was founded by **Soltritov41** and **Kanelmir42**.
+### **Funding**
+- **Baranan65** is funded by **Annelka57** and **Venfenven60**.
+- **Zunkadax61** is funded by **Tovpelqui56**, **Galmiryos172**, and **Kavensol38**.
+- **Kabarzun150** is funded by **Tripelqui64**.
+- **Ankaka40** is funded by **Venfenven60**, **Tripelqui64**, and **Solandax59**.
+- **Annelka57** is funded by **Oratribar62** and **Kavensol38**.
+- **Kabarzun150** acquired **Lexorafen51**.
+- **Triquifen169** acquired **Venfenven60**.
+- **Yosvorven36** acquired **Tovpelqui56**.
+- **Venfenven60** acquired **Trivorka20**.
+- **Ankaka40** acquired **Mirzunan44**.
+- **Trifenyos43** supplies **Kaorarin6**.
+- **Venfenven60** supplies **Yosvorven36**.
+- **Annelka57** supplies **Lexkarin52**.
+- **Trivorka20** is a member of **Annelka57**.
+- **Soltritov41** is a member of **Venfenven60**.
+- **Kagalan89** is a member of **Fenquitov54**.
+- **Anbargal45** is a member of **Oraorazun76**.
+- **Venfenven60** is a member of **Oraorazun76**.
+This network is highly interconnected, with many entities involved in multiple relationships across various domains, including business, funding, and employment.",kept
+m14b_035,Anmirdax26 acquired Vorkamir180.,"It also partners with **Nelsolan25** and **Venanpel5**.
+- **Tridaxsol24** is a hub of activity, supplying **Galnelrin16**, **Rinanbar28**, and **Venbarqui31**, and working at **Oraanzun14** and **Anmirdax26**.
+- **Venbarqui31** is a key supplier and member of multiple entities, including **Daxtribar7**, **Tovdaxbar12**, and **Tovmirrin18**.
+- **Tovdaxbar12** acquired **Tovzundax77** and **Pelvenka19**.
+- **Anmirdax26** acquired **Vorkamir180**.
+- **Lexmirzun29** acquired **Pelpelgal30**.",kept
+m14b_036,Lexoraqui136 was founded by Nelrintri155.,"- **Vororarin164** was founded by **Anrinka61**.
+- **Nelrintri155** was founded by **Yosanyos154**.
+- **Mirorafen14** was founded by **Barvenpel87**.
+**Acquisitions**:
+   - **Daxfensol151** acquired **Vororarin164**, **Yosanyos154**, and **Tovdaxdax97**.
+- **Zunmirgal158** acquired **Bargaltov146**, **Nelrintri155**, and **Tovtrifen138**.
+- **Lexoraqui136** acquired **Nelpelpel148**.
+- **Venvornel157** acquired **Zunmirgal158**.
+- **Mirorafen14** partners with **Tovyosven66** and **Nelzuntov139**.
+- **Nelrintri155** partners with **Ventovven145**.
+- **Miryostri182** supplies **Nelyosmir2**.
+- **Nelpelpel148** is a member of **Yosneltov147** and **Daxmiryos143**.
+- **Nelvenmir150** is a member of **Galfenyos137** and **Lexoraqui136**.
+- **Ventovven145** is a member of **Pelyossol162**.
+6.
+**Locations**:
+   - **Kamirnel185** is located in **Nelrintri155**.
+- **Vorvorbar135** is located in **Quiandax141**.
+- **Anrinka61** is located in **Daxmiryos143**.
+- **Nelrintri155** is located in **Mirorafen14**.
+7.
+- **Zunmirgal158** supplies **Tovbarpel159**.
+- **Galfenyos137** supplies **Lexoraqui136**, **Nelrintri155**, and **Mirorafen14**.
+- **Mirorafen14** supplies **Yosorazun79** and **Zunyosrin117**.",absent
+m14b_037,Trineldax169 partners with Yosvenyos96.,"Here's a summary of the key relationships and structures:
+
+### **Core Entities and Relationships**
+- **Venbarka175** is a foundational entity, as it:
+  - Founded **Rinoradax32**.
+- Supplies **Trineldax169**.
+- Is a member of **Zunvenven181**.
+- Has **Solzundax11** and **Zunvenven181** as members.
+- **Oraantov167** is a key player, as it:
+  - Works at **Trineldax169**, **Lexbarka185**, and **Mirkarin193**.
+- Partners with **Zunvenven181** and **Yosmirtri134**.
+- Funds **Pelkalex186** and **Pelkaan197**.
+- Is located in **Yosvenyos96**.
+- **Triquinel170** is a central figure, as it:
+  - Works at **Voryosyos194** and **Vorfenlex173**.
+- **Orayostri177** acquired **Vorfenlex173** and was founded by **Mirkarin193**.
+- **Partnerships**:
+  - **Trineldax169** partners with **Yosvenyos96**, **Trizunpel183**, and **Daxoraka192**.
+- **Barsolan187** partners with **Tovbarsol171** and **Vorfenlex173**.",kept
+m14b_038,Vorrinka184 acquired Tovdaxpel48.,"2.
+**Kakalex188** was founded by **Orarinyos187** and is located in **Vorrinka184**.
+It partners with **Soldaxka189**, **Fennelbar144**, and **Anbarfen177**, and is also the founder of **Nellexqui186** and **Gallexan130**.
+7.
+**Vorrinfen168** is a key player, acquiring **Rinsoldax185**, **Vorrinka184**, and **Vorrinfen168** was founded by **Lexvenvor52** and **Zunfenqui193**.
+It partners with **Kagaltri194**, **Nellexqui186**, and **Fentovpel183**.",absent
+m14b_039,Galzunan184 acquired Trioravor67.,"- **Barlextov189** was founded by **Quifenfen37** and acquired **Barbartri155** and **Lexbarqui185**.
+- **Galzunan184** was founded by **Yosquirin181**, acquired **Trioravor67**, and is located in **Pellexyos168**.
+- **Zunlextri190** was founded by **Kabaran173** and **Tovkavor165**, and later acquired **Barvorven174**.
+- **Zuntovsol74** is funded by **Peltovka123** and **Ananka120**, and was founded by **Rinorapel127** and **Nelyosora131**.
+- **Galzunan184** is located in **Pellexyos168**.
+- **Oravorzun179** was founded by **Nelnellex94** and is located in **Tovyosdax167**.",kept
+m14b_040,Trivorfen47 supplies Quimirven54.,"- **Zunquivor41** was founded by **Mirlexnel36** and **Zuntovsol147**.
+- **Trivorfen47** was founded by **Kasollex44**, **Daxbaryos67**, and **Rintrifen42**.
+- **Lexquiora43** was founded by **Kalextov45**.
+- **Lexsolfen38** partners with **Annelgal160** and **Trizunora52**.
+- **Quimirven54** partners with **Quinelora154** and **Quirinzun57**.
+- **Fenfenrin59** partners with **Mirlexnel36**, **Kalextov45**, and **Rintrifen42**.
+- **Trizunora52** supplies **Lexsolfen38**, **Galbartri56**, and **Quirinzun57**.
+- **Lexsolfen38** supplies **Baranka34**, **Anmirpel64**, and **Quimirven54**.
+- **Mirlexnel36** supplies **Galbartri56** and **Anfenrin65**.
+- **Lexgallex49** supplies **Solvengal35**, **Rintrifen42**, and **Quirinzun57**.
+- **Trivorfen47** supplies **Daxfendax46**, **Galbartri56**, and **Quimirven54**.
+5.
+**Locations**:
+   - **Tritovvor16** is located in **Quimirven54**.
+- **Galbartri56** is located in **Lexrinqui37** and **Pelorafen71**.
+- **Quimirven54** is located in **Katovan40** and **Fenyosan122**.
+- **Baranka34** is located in **Quirinzun57**, **Galvorgal50**, and **Lexrinqui37**.
+- **Rintrifen42** is located in **Lexvorbar148** and **Solvengal35**.
+- **Trivorfen47** is located in **Trigalbar151**.
+6.
+- **Trizunora52** is a member of **Lexrinqui37** and **Rinrinzun48**.
+- **Quimirven54** is a member of **Yosquiven55** and **Venbarnel195**.
+- **Lexsolfen38** is a member of **Solvengal35**.
+- **Rinrinzun48** is a member of **Daxfendax46**, **Trizunora52**, and **Quioraqui193**.
+- **Quirinzun57** is a member of **Trivorfen47** and **Lexgallex49**.
+- **Kasollex44** is a member of **Yosquiven55** and **Venbarnel195**.",kept
+m14b_041,Daxoratov122 partners with Barfenqui103.,"**Galpelnel116**:
+   - Founded **Trigalrin112**.
+- Located in **Neltritov110**, **Daxoratov122**, and **Barrintri166**.
+- Acquired by **Nelyosora131** and **Tovfennel111**.
+5.
+**Nelsolan130**:
+   - Founded by **Daxoratov122** and **Rinyosqui108**.
+- Acquired by **Vorkanel107** and **Trigalrin112**.
+**Tovmirbar99**:
+   - Founded by **Zunpelfen105** and **Daxtrigal91**.
+- Partners with **Nelyosora131**, **Daxoratov122**, and **Vorkanel107**.
+- Has members like **Rinkavor113**, **Tovorazun114**, and **Neltritov110**.
+9.
+**Daxoratov122**:
+   - Located in **Tovvorbar117**.
+- Partners with **Zunpelfen105**, **Barfenqui103**, and **Barrintri166**.
+- Founded **Nelsolan130** and **Rinyosqui108**.
+10.
+**Rinyosqui108**:
+    - Partners with **Barrintri166**, **Tovmirbar99**, and **Daxoratov122**.
+- Acquired **Tovorazun114** and **Rinyosqui108**.
+- Supplies **Zunpelfen105** and **Rinyosqui108**.
+### **Key Locations and Founders:**
+- **Barrintri166** is located in **Daxoratov122** and **Nelquiyos101**.
+- **Daxoratov122** is located in **Tovvorbar117**.
+- **Nelquiyos101** is founded by **Neltritov110**.
+- **Yostriqui126** is funded by **Nelsolan130** and **Yoszuntri124**.
+- **Yoszuntri124** is located in **Daxoratov122** and founded by **Tovfennel111**.
+- **Fenvorka128** is founded by **Vorkanel107** and **Daxoratov122**.
+### **Conclusion:**
+This community is a highly interconnected network of entities, with complex relationships spanning employment, location, founding, funding, and partnerships.
+Key players like **Nelyosora131**, **Vorkanel107**, **Tovfennel111**, and **Daxoratov122** play central roles in the network, while others like **Mirpelka47**, **Trigalrin112**, and **Rinyosqui108** contribute to the structure through founding, partnerships, and supply chains.",kept
+m14b_042,Galrinfen161 is a member of Tovnelyos109.,"**Solvorbar133**:
+   - Partners with **Fennelbar144**, **Tovkaora156**, and **Venmiryos139**.
+- Funded by **Galrinfen161**.
+- Located in **Orazunora132**.
+- Acquired **Quifenvor140**.
+- Funded by **Galrinfen161** and **Fenorayos138**.
+- Partners with **Quibarvor159** and **Mirbarbar164**.",absent
+m14b_043,Quitrifen16 works at Rinlexfen146.,"2.
+**Vorvoryos175** is a major supplier, providing resources to **Daxgalven87**, **Fendaxpel190**, **Quitrifen16**, and **Zunquisol173**.
+It is also a member of **Lexpeltri187** and **Tovrinyos177**, and was founded by **Fennelfen166**.
+11.
+**Quitrifen16** is a central location, located in **Galquiora159**, and works at **Galvorrin197** and **Rinlexfen146**.
+It is also a member of **Lexpeltri187** and partners with **Zuntovnel181**.",kept
+m14b_044,Galventri154 was founded by Ventriyos149.,"3.
+**Oraquiyos135** works at **Solzunnel144**, which is funded by **Galventri154** and **Fenvorka128**.
+**Oraquiyos135** also supplies **Orafentov150** and was founded by **Fendaxtov159**.
+4.
+**Galventri154** works at **Lexanvor146** and **Zunoramir139**, and is funded by **Galyoska142** and **Fendaxtov159**.
+It was founded by **Ventriyos149** and partners with **Fennelfen151**.
+5.
+**Solzunnel144** is a hub of activity, being funded by **Galventri154** and **Fenvorka128**, and partners with **Barpelvor106**.
+It is also located in **Lexnelnel138**, and **Anoraven175** is a member of it.
+8.
+**Rinfentri133** is a major entity, founded by **Kanelrin152** and **Rintovpel177**, and acquired **Ventriyos149**, **Vorpelbar17**, and **Kaquimir145**.
+It is funded by **Daxnelka137** and **Solzunnel144**, and partners with **Kaquimir145**, **Rinbarrin134**, and **Tritrilex148**.
+10.
+**Zunoramir139** is funded by **Rinmirsol40**, **Anzunfen132**, and **Rinfentri133**, and is a hub for **Galventri154**, **Kaquimir145**, and **Kanelpel140**.
+This network is highly interdependent, with multiple entities working, funding, and partnering with each other, forming a complex web of relationships across various locations and functions.",kept
+m14b_045,Solquipel48 is a member of Lexvenrin69.,"It is supplied by **Tovquibar36**, **Zunquiqui46**, and **Quipelsol33**.
+**Tovpelrin64** works at **Solquipel48** and **Vorkagal60**.
+4.
+5.
+**Daxyosven63** was founded by **Solquipel48** and **Zunbarqui45**, and is located in **Tovlexbar50**.
+It is funded by **Galnelvor74** and supplies **Tovsolzun47**.
+6.
+**Solquipel48** is located in **Anfentov43**, founded by **Mirvenbar103**, and supplies **Vorlexdax55**.
+It is a member of **Lexvenrin69** and partners with **Vorkatri139**.
+7.
+9.
+**Vorkagal60** is founded by **Solquipel48**, funded by **Lexvorven65**, and works at **Mirvenbar103**.
+It partners with **Oratovka49** and **Tovkamir52**.
+13.
+**Pelrinora133** is funded by **Solquipel48**, acquired **Tovsolpel96**, **Nelanpel73**, and **Trivormir62**.
+It partners with **Rinbarbar91**, **Nelorabar38**, and **Rinquika127**.
+14.
+**Pelpelpel39** is located in **Vorlexdax55**, funded by **Solquipel48**, and supplies **Yosmirdax37**, **Daxyosven63**, and **Nelorabar38**.
+It is a member of **Lexvorven65** and **Tovpelrin64**.
+**Venpelzun40** is located in **Fenvorven35**, founded by **Pelvenrin42**, and acquired **Anfentov43** and **Tovlexora51**.
+It is funded by **Solquipel48** and works at **Orafenyos134**.
+This network demonstrates a complex web of interdependencies, with entities functioning as founders, funders, suppliers, partners, and locations for one another.",kept
+m14b_046,Solyosfen136 is funded by Triquimir150.,"2.
+**Fenbarqui135** is located in **Oratriyos140**, founded by **Rinpelven133** and **Solyosfen136**, and is a member of **Galpelmir6**.
+It supplies **Angalvor193** and **Barzunmir164**.
+6.
+**Tovoranel144** is funded by **Solyosfen136**, located in **Quitrifen16**, and is a member of **Trinelka148**.
+It was founded by **Nelringal155** and **Kavenmir141**.
+8.
+**Solyosfen136** is a member of **Yoszunka162**, and is funded by **Triquimir150**.
+It is also a member of **Yosmirzun83** and **Solzunmir161**.
+9.
+**Triquimir150** is a key figure, working at **Galquiora159**, **Kavenmir141**, and **Yoszunmir109**, and founding **Oraanmir91**.
+It is also funded by **Daxkabar138** and **Solyosfen136**.
+10.",kept
+m14b_047,Vortovqui137 supplies Vendaxora125.,"19.
+**Vortovqui137** is located in **Vorvormir138**, supplies **Vendaxora125**, and founded **Tribarfen156**.
+20.",kept
+m14b_048,Yosvenyos96 is funded by Lexsollex48.,"Here is a summary of the key relationships and structures:
+
+### **Key Entities and Their Relationships:**
+
+1.
+**Daxquitov60** is a central entity that:
+   - Acquired **Lexsollex48**, **Solvorvor53**, and **Fenanbar44**.
+- Funds **Zunrinven54**, **Fenfenlex45**, **Fenfenlex45**, **Anmirka57**, and **Fenfenlex45**.
+2.
+**Lexsollex48**:
+   - Acquired by **Daxquitov60**.
+- Found by **Neltritov61**.
+- Located in **Daxgalan195** and **Mirtovan33**.
+- Supplies **Yosvenyos96**.
+4.
+**Yosvenven47**:
+   - Partners with **Lexsollex48** and **Yosanka42**.
+- Funded by **Pelrinka160**.
+6.
+**Yosvenyos96**:
+   - Funded by **Lexsollex48**, **Oraantov167**, and **Oratovmir121**.
+- Located in **Tovfenqui65** and **Tovfenqui65**.
+- Funded by **Daxquitov60** and **Quivorvor39**.
+- Supplies **Lexsollex48** and **Venrinvor46**.
+8.
+**Galoradax56**:
+   - Works at **Mirneldax59** and **Venvoran52**.
+- Located in **Lexsollex48**.
+- Founded by **Venquika41**.
+- Works at **Tovvenfen50** and **Mirtovan33**.
+### **Key Locations and Memberships:**
+- **Tovfenqui65** is a central location, housing **Trioranel43**, **Lexsollex48**, and **Tovfenqui65**.
+- **Tovvenfen50** is a hub for **Yosvenven47**, **Barvenrin94**, and **Tovventov55**.
+- **Venrindax40** is a member of **Yosnelven64** and **Barvenrin94**.
+### **Conclusion:**
+This community is a dense web of interconnected entities, with **Daxquitov60**, **Zunrinven54**, **Lexsollex48**, and **Solzundax11** playing central roles.
+Relationships include funding, partnerships, acquisitions, and memberships, with multiple locations and overlapping memberships.",kept
+m14b_049,Solquisol64 was founded by Yossolnel2.,"14.
+**Solquisol64** is located in **Kaanandax140**, and is a member of **Pelorapel35** and **Solzunqui57**.
+15.
+16.
+**Daxlextov60** was founded by **Yossolnel2** and **Triyossol58**, is funded by **Kagaldax33**, and works at **Tovgalpel39**.
+17.
+20.
+**Vorvenan59** was founded by **Bargalqui12** and **Triyossol58**, is located in **Yossolnel2**, and supplies **Solquisol64**.
+This network demonstrates a complex web of interdependencies, with many entities acting as both funders and recipients, partners and members, and suppliers and acquirers.",absent
+m14b_050,Tovpelrin64 supplies Daxgalyos61.,"This complex network of entities reveals a highly interconnected community with multiple layers of relationships, including partnerships, acquisitions, locations, funding, and employment.
+Here is a summary of the key points:
+
+### **Key Entities and Relationships:**
+- **Nelorabar38** partners with **Tovquibar36**, is located in **Trivormir62**, and is a member of **Daxgalyos61**.
+It is also funded by **Tovkamir52** and founded by **Yosmirdax37**.
+It supplies **Quitrinel41** and is funded by **Tovdaxbar12**.
+- **Pelrinora133** acquired **Solnelmir126**, **Nelanpel73**, and **Daxgalyos61**, and is funded by **Pelpelpel39**, **Baryosvor100**, and **Tovkamir52**.
+It works at **Rinbarbar91** and **Trivormir62**, and is founded by **Tovsolpel96**.
+- **Pelvenrin42** is located in **Galnelvor74**, is funded by **Daxyosven63**, and works at **Tovanpel53** and **Pelpelan117**.
+- **Quipelsol33** is a member of **Oratovka49**, partners with **Daxyosven63**, and is acquired by **Tovpelrin64**.
+- **Fenvorven35** is located in **Oratovka49** and **Oramiran54**, acquired **Ventovnel66**, and is a member of **Daxyosven63**.
+- **Tovpelrin64** works at **Solquipel48** and **Oramiran54**, acquired **Quipelsol33**, **Vorkagal60**, and **Oratovka49**, and is funded by **Quivortov90** and **Tovkamir52**.
+- **Oratovka49** is located in **Galdaxqui58**, founded by **Zunquiqui46** and **Trivormir62**, and supplies **Anfentov43**.
+- **Galdaxqui58** supplies **Tovpelrin64**, partners with **Daxyosven63**, and is located in **Galdaxqui58**.
+- **Kavorfen34** was founded by **Vorquiven176**, is located in **Fenrinqui93**, and is funded by **Yosmirdax37** and **Daxrinmir186**.
+- **Daxyosven63** is a member of **Tovkamir52**, located in **Pelpelpel39** and **Tovlexbar50**, and is acquired by **Vorlexdax55**, **Zunbarqui45**, and **Tovpelrin64**.
+- **Tovkamir52** funds **Daxgalyos61**, **Tovlexbar50**, **Rinmirfen59**, and **Tovquibar36**.
+- **Yosmirdax37** supplies **Quipelsol33**, is funded by **Nelorabar38**, and founded by **Rinmirfen59**.
+- **Quitrinel41** supplies **Galnelvor74**, **Tovanpel53**, and **Anfentov43**, and is funded by **Galdaxqui58** and **Rinmirfen59**.
+- **Zunquiqui46** works at **Anfentov43**, **Venpelzun40**, and **Tovpelrin64**, and partners with **Tovpelrin64** and **Tovlexora51**.
+- **Tovlexora51** partners with **Trivormir62**, **Quisolfen27**, and **Quitrinel41**, and supplies **Lexvorven65**.
+- **Anfentov43** acquired **Zunbarqui45**, works at **Galpelrin160**, and is supplied by **Oratovka49** and **Quitrinel41**.
+- **Vorkagal60** was founded by **Pelpelgal30**, acquired **Oramiran54**, and is acquired by **Tovpelrin64**.
+- **Solquipel48** was founded by **Daxyosven63**, is a member of **Yosmirdax37**, and acquired **Daxgalyos61**.
+- **Tovsolzun47** partners with **Nelorabar38** and **Quipelsol33**, and founded **Tovpelrin64**.
+- **Oramiran54** is located in **Quitrinel41**, works at **Tovsolzun47**, and is funded by **Lexvorven65**.
+- **Venpelzun40** works at **Tovpelrin64** and **Galdaxqui58**, acquired **Lexvorven65**, and is a member of **Pelpelpel39**.
+- **Daxyosmir57** is located in **Zunbarqui45**, and supplies **Lexvorven65**.
+- **Venfenlex153** was founded by **Lexvorven65**.
+- **Trivormir62** is a member of **Quitrinel41**, works at **Tovquibar36**, and is funded by **Tovpelrin64**.
+- **Tovsolpel96** founded **Pelrinora133**.
+- **Tovsolpel96** founded **Pelrinora133**.
+- **Tovpelrin64** supplies **Daxgalyos61** and **Tovquibar36**.
+- **Tovkamir52** funds **Tovquibar36**, **Tovlexbar50**, **Rinmirfen59**, and **Tovlexbar50**.
+- **Tovlexbar50** is acquired by **Quitrinel41**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovsolzun47** supplies **Daxyosven63**.
+- **Pelrinora133** supplies **Solvoran87**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** was founded by **Tovsolzun47**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin64** acquired **Vorkagal60**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** partners with **Tovlexora51**.
+- **Tovpelrin64** supplies **Daxgalyos61**.
+- **Tovpelrin64** works at **Oramiran54**.
+- **Tovpelrin",kept
+m14b_051,Lextovan92 is funded by Vormirbar84.,"Here's a summary of the key relationships and structures:
+
+### **Founding and Ownership**
+- **Fenoraan67** was founded by **Lexsolan180**, **Antrian82**, and **Solsoltri77**.
+- **Orazunvor87** was founded by **Anquimir70** and **Lextovan92**.
+- **Solsoltri77** was founded by **Fendaxdax75**.
+- **Galrindax35** founded **Kavorpel76** and **Orazunvor87**.
+### **Employment**
+- **Lexbarrin81** works at **Tovlexzun98**, **Vormirbar84**, and **Vornelpel72**.
+- **Daxrinmir89** works at **Lextovan92**.
+- **Quidaxmir88** works at **Solzuntri93**.
+- **Lextovan92** works at **Fenoraan67** and **Yoskaqui90**.
+- **Tritovsol86** works at **Vornelpel72**.
+- **Solsoltri77** partners with **Barzunka78** and **Pelpelpel91**.
+### **Funding**
+- **Galdaxpel69** is funded by **Lextovan92**.
+- **Kavorpel76** is funded by **Quidaxmir88** and **Anyosora97**.
+- **Solzundax11** is funded by **Lextovan92**.
+- **Lexrinrin79** is funded by **Neldaxfen58** and **Quidaxmir88**.
+- **Vornelpel72** is funded by **Solzuntri93** and **Daxrinmir89**.
+- **Lextovan92** is funded by **Vormirbar84**.
+- **Fenoraan67** is funded by **Pelgalrin66**.
+- **Solsoltri77** is funded by **Lexrinrin79** and **Solventri161**.
+- **Vormirbar84** is funded by **Anquimir70**.
+- **Neldaxfen58** supplies **Quidaxmir88**.
+- **Rinoradax32** supplies **Antrian82** and **Fenzungal123**.
+- **Rinoradax32** is supplied by **Fendaxdax75**, **Kayosrin112**, and **Vormirbar84**.
+- **Pelkadax85** supplies **Tritovsol86**, **Kakaan74**, and **Galtovnel95**.
+- **Rinoradax32** is supplied by **Fendaxdax75**, **Kayosrin112**, and **Vormirbar84**.
+- **Anquimir70** supplies **Antrian82**, **Vormirbar84**, and **Oraoragal21**.
+- **Kakaan74** supplies **Lexsolan180** and **Fendaxdax75**.
+- **Vormirbar84** supplies **Pelpelpel91**.
+- **Anyosora97** supplies **Oraoragal21** and **Yoskaqui90**.
+- **Fendaxdax75** acquired **Kavorpel76**, **Anzunsol25**, and **Solvenqui119**.
+- **Antrian82** acquired **Rinoradax32** and **Lextovan92**.
+- **Galtovnel95** acquired **Venyosbar83**.
+- **Lexsolan180** is located in **Barzunka78**.
+- **Lextovan92** is located in **Pelkadax85**.
+- **Fendaxdax75** is located in **Kakaan74**.
+- **Lexbarrin81** is located in **Fendaxdax75** and **Vormirbar84**.
+- **Vornelpel72** is located in **Vorfenlex173**.",kept
+m14b_052,Fenquimir194 acquired Barpelfen92.,NO SENTENCE CONTAINS EITHER ENTITY,absent
+m14b_053,Triquitov65 is a member of Vorgallex72.,"12.
+**Rinyosnel90**:
+    - Founded by **Triquitov65** and **Tovsoldax169**.
+- Funded by **Tovsollex92**, **Zuntovtri135**, and **Rinyosnel90**.",absent
+m14b_054,Zungaltov135 acquired Nelvenmir148.,"- **Solrinbar154** is located in **Yoslexqui155** and **Anquinel153**, and is funded by **Tovorazun49**.
+It supplies **Nelvenmir148** and **Nelzunqui143**, and is also funded by **Tovorazun49**.
+**Solrinbar154** was founded by **Orarinsol162**.
+- **Nelvenmir148** is located in **Neldaxfen58**, acquired **Venyosbar83**, and is a member of **Anzunqui164**.
+It is also funded by **Lexsolan180** and **Zungaltov135**.
+- **Tridaxtri138** was founded by **Anzunqui164**, is located in **Fenzunpel142**, and supplies **Solrinbar154** and **Tovgaltri137**.
+- **Ankaven152** works at **Oravenven132**, is funded by **Triorazun157**, and founded **Gallexora140**.
+- **Zungaltov135** acquired **Nelvenmir148**, is a member of **Pelrinka160**, and works at **Yosgalan159**.
+- **Tovbaran156** was founded by **Solrinbar154**, is located in **Neldaxfen58**, and acquired **Karinven144**.
+- **Lexsolan180** is funded by **Fennellex151**, works at **Triorazun157**, and is a member of **Nelpelmir158**.
+- **Solventri161** is located in **Gallexora140**, was founded by **Zungaltov135**, and acquired **Solrinbar154**.
+- **Sollexlex149** is located in **Tovbaran156**, is funded by **Peltovbar150**, and was founded by **Yosgalan159**.",kept
+m14b_055,Lexgalven12 acquired Solfenyos24.,"This complex network of entities reveals a highly interconnected community with multiple layers of relationships, including supply chains, funding, employment, acquisitions, and memberships.
+Here is a summary of the key relationships and structures:
+
+### **Key Entities and Their Roles:**
+- **Fendaxven16** is a central entity, supplying multiple entities (e.g., Tovpelan21, Solfenyos24), being funded by Anbarbar17, and having members in Voranlex4 and Soloratov5.
+It was founded by Tovmirbar31 and partners with Vorgalyos13.
+It acquired Barzuntov27 and is a member of Fenquibar26.
+- **Daxtovqui28** is located in Venkaven10 and Barzuntov27, and is funded by Lexgalven12 and Galansol25.
+It partners with Yosmirdax30 and acquired Nelanora19 and Galrinsol15.
+- **Lexgalven12** is a member of Vorgalyos13 and supplies Solfenyos24 and Kasoldax32.
+It acquired Solfenyos24 and Kasoldax32, and is located in Venkaven10.
+- **Solfenyos24** is funded by Quiorayos29 and Pelorafen0, and supplies Fendaxven16.
+It is a member of Fenquibar26 and works at Daxtovqui28.
+- **Quiorayos29** is a member of Fenquibar26 and supplies Lexgalven12.
+It was founded by Kaquilex23 and is located in Fengalven18.
+- **Pelorafen0** supplies Anbarbar17 and partners with Yostriven22.
+It is funded by Tovzunora3 and works at Lexgalven12.
+- **Tovzunora3** is located in Tovpelan21 and Fendaxven16, and is funded by Quimirbar11 and Tovzunora3.
+It works at Venkaven10 and Quiorayos29, and supplies Solfenyos24.
+- **Yostriven22** is acquired by Mirtritri63 and is funded by Zunoravor2 and Tovzunora3.
+It works at Fendaxven16 and is employed by Zunoravor2.
+- **Zunoravor2** works at Fengalven18 and Quiyostri8, and is located in Solfenyos24.
+It is funded by Yostriven22.
+- **Triquitov65** is located in Lexgalven12 and founded Quiyostri8.
+- **Quiyostri8** is located in Triquitov65 and is a member of Yosmirdax30.
+It is located in Nelyosora1 and supplies Vorgalyos13.
+- **Fenquibar26** is founded by Solfenyos24 and is located in Barzuntov27.
+It is funded by Kaquilex23 and supplies Pelgalvor6 and Fendaxven16.
+It is funded by Yostriven22 and acquired by Mirtritri63.
+- **Daxlexdax14** is located in Lexgalven12 and Yosquifen20, and is funded by Trisolyos77.
+It acquired Fenquibar26 and is a member of Nelanora19.
+### **Summary:**
+This community is a complex web of interdependent entities, with multiple layers of funding, employment, partnerships, and acquisitions.
+**Fendaxven16** and **Tovpelan21** appear to be central hubs, while **Anbarbar17**, **Daxtovqui28**, and **Lexgalven12** play significant roles in the supply chain and funding networks.
+The community spans multiple locations, including **Rinyosnel90**, **Nelyosora1**, **Venkaven10**, and **Oraanka87**, and includes a wide range of relationships, from founding and acquisition to employment and partnerships.",kept
+m14b_056,Vorpelbar135 supplies Vendaxzun114.,NO SENTENCE CONTAINS EITHER ENTITY,absent
+m14b_057,Anorayos33 is located in Quilexpel41.,"4.
+**Rinmirsol40**:
+   - A member of **Anoraven175** and **Quilexpel41**.
+- Founded by **Bartrinel39**.
+- Located in **Anyosrin35**.
+- Partners with **Tribardax62** and **Quilexpel41**.
+11.
+**Anyosrin35**:
+    - Funded by **Soloraka54**, **Tritovrin58**, and **Lexantri52**.
+- Located in **Quilexpel41** and **Oraoravor55**.
+- Acquired **Kanelven36**.
+13.
+**Quilexpel41**:
+    - Founded by **Bardaxzun63**.
+- Acquired **Venyosvor60**.
+- Located in **Anorayos33**.
+- Supplies **Tritovbar43**.
+**Galbardax65**:
+    - Founded by **Peltovka123**.
+- Located in **Anorayos33**.
+- Has members like **Galquipel53** and **Galmiryos141**.",wrong_direction
+m14b_058,Solfenyos24 is funded by Kasoldax32.,"This complex network of entities reveals a highly interconnected community with multiple layers of relationships, including supply chains, funding, employment, acquisitions, and memberships.
+Here is a summary of the key relationships and structures:
+
+### **Key Entities and Their Roles:**
+- **Fendaxven16** is a central entity, supplying multiple entities (e.g., Tovpelan21, Solfenyos24), being funded by Anbarbar17, and having members in Voranlex4 and Soloratov5.
+It was founded by Tovmirbar31 and partners with Vorgalyos13.
+It partners with Yosmirdax30 and acquired Nelanora19 and Galrinsol15.
+- **Lexgalven12** is a member of Vorgalyos13 and supplies Solfenyos24 and Kasoldax32.
+It acquired Solfenyos24 and Kasoldax32, and is located in Venkaven10.
+- **Solfenyos24** is funded by Quiorayos29 and Pelorafen0, and supplies Fendaxven16.
+It is a member of Fenquibar26 and works at Daxtovqui28.
+- **Tovzunora3** is located in Tovpelan21 and Fendaxven16, and is funded by Quimirbar11 and Tovzunora3.
+It works at Venkaven10 and Quiorayos29, and supplies Solfenyos24.
+- **Yostriven22** is acquired by Mirtritri63 and is funded by Zunoravor2 and Tovzunora3.
+It works at Yosquifen20 and is a member of Tovpelan21.
+- **Nelanora19** is funded by Kasoldax32 and partners with Tovzunora3.
+It is located in Venkaven10 and acquired by Yostriven22.
+It is located in Daxlexdax14 and supplies Quiorayos29.
+- **Fengalven18** is located in Nelyosora1 and supplies Kasoldax32 and Oravorpel122.
+It works at Fendaxven16 and is employed by Zunoravor2.
+- **Zunoravor2** works at Fengalven18 and Quiyostri8, and is located in Solfenyos24.
+It is funded by Yostriven22.
+- **Quimirbar11** is located in Anbarbar17 and works at Daxtovqui28.
+- **Kasoldax32** is a member of Quiorayos29 and partners with Fenquibar26.
+It is located in Nelyosora1 and supplies Vorgalyos13.
+- **Fenquibar26** is founded by Solfenyos24 and is located in Barzuntov27.
+It is funded by Kaquilex23 and supplies Pelgalvor6 and Fendaxven16.
+It was founded by Nelyosora1 and acquired by Anbarbar17 and Venkaven10.
+- **Nelyosora1** is located in Daxlexdax14 and works at Kasoldax32.
+It is funded by Yostriven22 and acquired by Mirtritri63.
+- **Kaneltov119** is founded by Soloratov5 and is funded by Yosmirdax30.
+- **Yosmirdax30** is located in Kasoldax32 and partners with Fenquibar26.
+It is funded by Kaneltov119 and works at Galrinsol15.",absent
+m14b_059,Fenfensol38 was founded by Oravengal76.,"- **Lextovsol92** was founded by **Orarinbar93**.
+- **Fenfensol38** was founded by **Oravengal76**.
+- **Orazuntov186** was founded by **Venorazun69**.
+- **Vorquipel88** partners with **Vensolqui23** and **Mirorafen14**.
+- **Fenquiven81** partners with **Oravengal76**, **Lexoraqui136**, and **Quifendax59**.
+- **Anfendax70** is a member of **Kafenka90** and **Bargalbar89**.
+### **Funding and Acquisition**
+- **Anfendax70** is funded by **Barvenpel87**, **Nelgalvor94**, and **Venbartri74**.
+- **Oravengal76** is funded by **Venorazun69** and **Orarinbar93**.
+- **Vornelvor77** is funded by **Oravengal76**.
+- **Ankaan96** is funded by **Vorquipel88** and **Orarinbar93**.
+### **Acquisitions**
+- **Baranfen71** acquired **Orarinbar93**, **Quitrian82**, and **Pelsoltri86**.
+- **Oravengal76** acquired **Quibarzun19**, **Vorquipel88**, and **Yosorazun79**.
+- **Yosorazun79** acquired **Fenquiven81** and **Tovsolyos75**.
+- **Nelgalvor94** supplies **Tovyosven66**, **Anrinvor73**, and **Kafenka90**.
+- **Oravengal76** supplies **Quivennel80** and **Galquika40**.
+- **Lexlexdax68** supplies **Galquika40**.
+### **Conclusion**
+This community is a dense web of interdependent entities, with multiple layers of founding, funding, employment, and acquisition.
+Key players like **Venorazun69**, **Ankaan96**, **Baranfen71**, and **Oravengal76** are central to many relationships, while **Lexlexdax68**, **Quisolyos174**, and **Fenquiven81** serve as hubs for partnerships and acquisitions.
+The network spans a wide range of activities, from founding and funding to employment and collaboration, indicating a highly integrated and dynamic system.",kept

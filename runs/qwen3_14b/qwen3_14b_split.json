@@ -1,0 +1,906 @@
+{
+  "seed": 42,
+  "n_items": 60,
+  "items": [
+    {
+      "id": "m14b_000",
+      "row_order": 0,
+      "p_out": 0.004,
+      "seed": 4,
+      "graph_id": "pout0.004_seed4",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Pelanqui137",
+        "acquired",
+        "Pelvenora147"
+      ]
+    },
+    {
+      "id": "m14b_001",
+      "row_order": 1,
+      "p_out": 0.004,
+      "seed": 1,
+      "graph_id": "pout0.004_seed1",
+      "comm_id": 3,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Rinbardax131",
+        "located_in",
+        "Bargalora64"
+      ]
+    },
+    {
+      "id": "m14b_002",
+      "row_order": 2,
+      "p_out": 0.01,
+      "seed": 5,
+      "graph_id": "pout0.01_seed5",
+      "comm_id": 2,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Venvenzun195",
+        "partners_with",
+        "Triquitov65"
+      ]
+    },
+    {
+      "id": "m14b_003",
+      "row_order": 3,
+      "p_out": 0.004,
+      "seed": 9,
+      "graph_id": "pout0.004_seed9",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Venzunnel3",
+        "works_at",
+        "Fentrifen156"
+      ]
+    },
+    {
+      "id": "m14b_004",
+      "row_order": 4,
+      "p_out": 0.01,
+      "seed": 10,
+      "graph_id": "pout0.01_seed10",
+      "comm_id": 3,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Daxzunvor34",
+        "supplies",
+        "Fenoralex35"
+      ]
+    },
+    {
+      "id": "m14b_005",
+      "row_order": 5,
+      "p_out": 0.004,
+      "seed": 4,
+      "graph_id": "pout0.004_seed4",
+      "comm_id": 3,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Solorapel113",
+        "supplies",
+        "Rinquigal77"
+      ]
+    },
+    {
+      "id": "m14b_006",
+      "row_order": 6,
+      "p_out": 0.004,
+      "seed": 17,
+      "graph_id": "pout0.004_seed17",
+      "comm_id": 0,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Vendaxzun173",
+        "works_at",
+        "Tovtribar175"
+      ]
+    },
+    {
+      "id": "m14b_007",
+      "row_order": 7,
+      "p_out": 0.01,
+      "seed": 14,
+      "graph_id": "pout0.01_seed14",
+      "comm_id": 4,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Nelsolora124",
+        "supplies",
+        "Tovmirqui100"
+      ]
+    },
+    {
+      "id": "m14b_008",
+      "row_order": 8,
+      "p_out": 0.01,
+      "seed": 11,
+      "graph_id": "pout0.01_seed11",
+      "comm_id": 0,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Neltovmir7",
+        "supplies",
+        "Trigalyos131"
+      ]
+    },
+    {
+      "id": "m14b_009",
+      "row_order": 9,
+      "p_out": 0.004,
+      "seed": 8,
+      "graph_id": "pout0.004_seed8",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Galkapel117",
+        "funded_by",
+        "Galoradax131"
+      ]
+    },
+    {
+      "id": "m14b_010",
+      "row_order": 10,
+      "p_out": 0.01,
+      "seed": 7,
+      "graph_id": "pout0.01_seed7",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Vororabar62",
+        "founded_by",
+        "Anvenan43"
+      ]
+    },
+    {
+      "id": "m14b_011",
+      "row_order": 11,
+      "p_out": 0.01,
+      "seed": 12,
+      "graph_id": "pout0.01_seed12",
+      "comm_id": 3,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Nelgalqui164",
+        "acquired",
+        "Venzunqui139"
+      ]
+    },
+    {
+      "id": "m14b_012",
+      "row_order": 12,
+      "p_out": 0.01,
+      "seed": 18,
+      "graph_id": "pout0.01_seed18",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Lextovdax68",
+        "partners_with",
+        "Pelnelsol17"
+      ]
+    },
+    {
+      "id": "m14b_013",
+      "row_order": 13,
+      "p_out": 0.004,
+      "seed": 9,
+      "graph_id": "pout0.004_seed9",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Solquifen63",
+        "founded_by",
+        "Soloraan95"
+      ]
+    },
+    {
+      "id": "m14b_014",
+      "row_order": 14,
+      "p_out": 0.01,
+      "seed": 13,
+      "graph_id": "pout0.01_seed13",
+      "comm_id": 3,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Lexlextov70",
+        "member_of",
+        "Daxtovka170"
+      ]
+    },
+    {
+      "id": "m14b_015",
+      "row_order": 15,
+      "p_out": 0.01,
+      "seed": 12,
+      "graph_id": "pout0.01_seed12",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Rinnelvor13",
+        "partners_with",
+        "Pellexgal109"
+      ]
+    },
+    {
+      "id": "m14b_016",
+      "row_order": 16,
+      "p_out": 0.004,
+      "seed": 12,
+      "graph_id": "pout0.004_seed12",
+      "comm_id": 4,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Tovgalpel39",
+        "partners_with",
+        "Nellexrin40"
+      ]
+    },
+    {
+      "id": "m14b_017",
+      "row_order": 17,
+      "p_out": 0.004,
+      "seed": 17,
+      "graph_id": "pout0.004_seed17",
+      "comm_id": 1,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Mirtridax32",
+        "supplies",
+        "Fenrinqui93"
+      ]
+    },
+    {
+      "id": "m14b_018",
+      "row_order": 18,
+      "p_out": 0.004,
+      "seed": 12,
+      "graph_id": "pout0.004_seed12",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Yosfenmir76",
+        "located_in",
+        "Rinyosnel79"
+      ]
+    },
+    {
+      "id": "m14b_019",
+      "row_order": 19,
+      "p_out": 0.01,
+      "seed": 9,
+      "graph_id": "pout0.01_seed9",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Anlexven18",
+        "partners_with",
+        "Zunnelan19"
+      ]
+    },
+    {
+      "id": "m14b_020",
+      "row_order": 20,
+      "p_out": 0.01,
+      "seed": 14,
+      "graph_id": "pout0.01_seed14",
+      "comm_id": 5,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Daxbargal134",
+        "founded_by",
+        "Nelzunvor81"
+      ]
+    },
+    {
+      "id": "m14b_021",
+      "row_order": 21,
+      "p_out": 0.01,
+      "seed": 10,
+      "graph_id": "pout0.01_seed10",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Kapelan61",
+        "member_of",
+        "Mirtovtri174"
+      ]
+    },
+    {
+      "id": "m14b_022",
+      "row_order": 22,
+      "p_out": 0.01,
+      "seed": 13,
+      "graph_id": "pout0.01_seed13",
+      "comm_id": 0,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Barpelvor106",
+        "funded_by",
+        "Peltovka123"
+      ]
+    },
+    {
+      "id": "m14b_023",
+      "row_order": 23,
+      "p_out": 0.004,
+      "seed": 2,
+      "graph_id": "pout0.004_seed2",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Daxtriora188",
+        "supplies",
+        "Trisolpel117"
+      ]
+    },
+    {
+      "id": "m14b_024",
+      "row_order": 24,
+      "p_out": 0.01,
+      "seed": 14,
+      "graph_id": "pout0.01_seed14",
+      "comm_id": 4,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Oravortri130",
+        "founded_by",
+        "Trigalka112"
+      ]
+    },
+    {
+      "id": "m14b_025",
+      "row_order": 25,
+      "p_out": 0.004,
+      "seed": 19,
+      "graph_id": "pout0.004_seed19",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Fenmirrin52",
+        "acquired",
+        "Tovnelan65"
+      ]
+    },
+    {
+      "id": "m14b_026",
+      "row_order": 26,
+      "p_out": 0.004,
+      "seed": 18,
+      "graph_id": "pout0.004_seed18",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Pelvenfen160",
+        "member_of",
+        "Quidaxtri96"
+      ]
+    },
+    {
+      "id": "m14b_027",
+      "row_order": 27,
+      "p_out": 0.004,
+      "seed": 10,
+      "graph_id": "pout0.004_seed10",
+      "comm_id": 1,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Galfenvor148",
+        "partners_with",
+        "Daxfenmir122"
+      ]
+    },
+    {
+      "id": "m14b_028",
+      "row_order": 28,
+      "p_out": 0.004,
+      "seed": 5,
+      "graph_id": "pout0.004_seed5",
+      "comm_id": 4,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Orabarora70",
+        "member_of",
+        "Galyoszun82"
+      ]
+    },
+    {
+      "id": "m14b_029",
+      "row_order": 29,
+      "p_out": 0.01,
+      "seed": 4,
+      "graph_id": "pout0.01_seed4",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Zunvorpel99",
+        "founded_by",
+        "Rinlexlex127"
+      ]
+    },
+    {
+      "id": "m14b_030",
+      "row_order": 30,
+      "p_out": 0.004,
+      "seed": 19,
+      "graph_id": "pout0.004_seed19",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Nelvengal173",
+        "partners_with",
+        "Daxbarnel48"
+      ]
+    },
+    {
+      "id": "m14b_031",
+      "row_order": 31,
+      "p_out": 0.004,
+      "seed": 7,
+      "graph_id": "pout0.004_seed7",
+      "comm_id": 3,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Anrinrin21",
+        "located_in",
+        "Lexquipel2"
+      ]
+    },
+    {
+      "id": "m14b_032",
+      "row_order": 32,
+      "p_out": 0.01,
+      "seed": 12,
+      "graph_id": "pout0.01_seed12",
+      "comm_id": 0,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Tovyosnel0",
+        "partners_with",
+        "Solanan23"
+      ]
+    },
+    {
+      "id": "m14b_033",
+      "row_order": 33,
+      "p_out": 0.01,
+      "seed": 8,
+      "graph_id": "pout0.01_seed8",
+      "comm_id": 3,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Oraoragal21",
+        "partners_with",
+        "Antrian82"
+      ]
+    },
+    {
+      "id": "m14b_034",
+      "row_order": 34,
+      "p_out": 0.004,
+      "seed": 6,
+      "graph_id": "pout0.004_seed6",
+      "comm_id": 0,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Venfenven60",
+        "member_of",
+        "Oraorazun76"
+      ]
+    },
+    {
+      "id": "m14b_035",
+      "row_order": 35,
+      "p_out": 0.004,
+      "seed": 17,
+      "graph_id": "pout0.004_seed17",
+      "comm_id": 1,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Anmirdax26",
+        "acquired",
+        "Vorkamir180"
+      ]
+    },
+    {
+      "id": "m14b_036",
+      "row_order": 36,
+      "p_out": 0.004,
+      "seed": 15,
+      "graph_id": "pout0.004_seed15",
+      "comm_id": 3,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Lexoraqui136",
+        "founded_by",
+        "Nelrintri155"
+      ]
+    },
+    {
+      "id": "m14b_037",
+      "row_order": 37,
+      "p_out": 0.01,
+      "seed": 8,
+      "graph_id": "pout0.01_seed8",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Trineldax169",
+        "partners_with",
+        "Yosvenyos96"
+      ]
+    },
+    {
+      "id": "m14b_038",
+      "row_order": 38,
+      "p_out": 0.01,
+      "seed": 18,
+      "graph_id": "pout0.01_seed18",
+      "comm_id": 0,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Vorrinka184",
+        "acquired",
+        "Tovdaxpel48"
+      ]
+    },
+    {
+      "id": "m14b_039",
+      "row_order": 39,
+      "p_out": 0.01,
+      "seed": 13,
+      "graph_id": "pout0.01_seed13",
+      "comm_id": 5,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Galzunan184",
+        "acquired",
+        "Trioravor67"
+      ]
+    },
+    {
+      "id": "m14b_040",
+      "row_order": 40,
+      "p_out": 0.01,
+      "seed": 3,
+      "graph_id": "pout0.01_seed3",
+      "comm_id": 0,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Trivorfen47",
+        "supplies",
+        "Quimirven54"
+      ]
+    },
+    {
+      "id": "m14b_041",
+      "row_order": 41,
+      "p_out": 0.004,
+      "seed": 13,
+      "graph_id": "pout0.004_seed13",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Daxoratov122",
+        "partners_with",
+        "Barfenqui103"
+      ]
+    },
+    {
+      "id": "m14b_042",
+      "row_order": 42,
+      "p_out": 0.01,
+      "seed": 18,
+      "graph_id": "pout0.01_seed18",
+      "comm_id": 1,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Galrinfen161",
+        "member_of",
+        "Tovnelyos109"
+      ]
+    },
+    {
+      "id": "m14b_043",
+      "row_order": 43,
+      "p_out": 0.01,
+      "seed": 1,
+      "graph_id": "pout0.01_seed1",
+      "comm_id": 1,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Quitrifen16",
+        "works_at",
+        "Rinlexfen146"
+      ]
+    },
+    {
+      "id": "m14b_044",
+      "row_order": 44,
+      "p_out": 0.01,
+      "seed": 13,
+      "graph_id": "pout0.01_seed13",
+      "comm_id": 4,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Galventri154",
+        "founded_by",
+        "Ventriyos149"
+      ]
+    },
+    {
+      "id": "m14b_045",
+      "row_order": 45,
+      "p_out": 0.01,
+      "seed": 17,
+      "graph_id": "pout0.01_seed17",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Solquipel48",
+        "member_of",
+        "Lexvenrin69"
+      ]
+    },
+    {
+      "id": "m14b_046",
+      "row_order": 46,
+      "p_out": 0.01,
+      "seed": 1,
+      "graph_id": "pout0.01_seed1",
+      "comm_id": 5,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Solyosfen136",
+        "funded_by",
+        "Triquimir150"
+      ]
+    },
+    {
+      "id": "m14b_047",
+      "row_order": 47,
+      "p_out": 0.004,
+      "seed": 5,
+      "graph_id": "pout0.004_seed5",
+      "comm_id": 0,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Vortovqui137",
+        "supplies",
+        "Vendaxora125"
+      ]
+    },
+    {
+      "id": "m14b_048",
+      "row_order": 48,
+      "p_out": 0.004,
+      "seed": 8,
+      "graph_id": "pout0.004_seed8",
+      "comm_id": 2,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Yosvenyos96",
+        "funded_by",
+        "Lexsollex48"
+      ]
+    },
+    {
+      "id": "m14b_049",
+      "row_order": 49,
+      "p_out": 0.004,
+      "seed": 12,
+      "graph_id": "pout0.004_seed12",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Solquisol64",
+        "founded_by",
+        "Yossolnel2"
+      ]
+    },
+    {
+      "id": "m14b_050",
+      "row_order": 50,
+      "p_out": 0.004,
+      "seed": 17,
+      "graph_id": "pout0.004_seed17",
+      "comm_id": 2,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Tovpelrin64",
+        "supplies",
+        "Daxgalyos61"
+      ]
+    },
+    {
+      "id": "m14b_051",
+      "row_order": 51,
+      "p_out": 0.004,
+      "seed": 8,
+      "graph_id": "pout0.004_seed8",
+      "comm_id": 3,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Lextovan92",
+        "funded_by",
+        "Vormirbar84"
+      ]
+    },
+    {
+      "id": "m14b_052",
+      "row_order": 52,
+      "p_out": 0.004,
+      "seed": 1,
+      "graph_id": "pout0.004_seed1",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Fenquimir194",
+        "acquired",
+        "Barpelfen92"
+      ]
+    },
+    {
+      "id": "m14b_053",
+      "row_order": 53,
+      "p_out": 0.004,
+      "seed": 5,
+      "graph_id": "pout0.004_seed5",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Triquitov65",
+        "member_of",
+        "Vorgallex72"
+      ]
+    },
+    {
+      "id": "m14b_054",
+      "row_order": 54,
+      "p_out": 0.004,
+      "seed": 8,
+      "graph_id": "pout0.004_seed8",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Zungaltov135",
+        "acquired",
+        "Nelvenmir148"
+      ]
+    },
+    {
+      "id": "m14b_055",
+      "row_order": 55,
+      "p_out": 0.004,
+      "seed": 5,
+      "graph_id": "pout0.004_seed5",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": true,
+      "triple": [
+        "Lexgalven12",
+        "acquired",
+        "Solfenyos24"
+      ]
+    },
+    {
+      "id": "m14b_056",
+      "row_order": 56,
+      "p_out": 0.01,
+      "seed": 16,
+      "graph_id": "pout0.01_seed16",
+      "comm_id": 4,
+      "stratum": "cut",
+      "v2_kept": false,
+      "triple": [
+        "Vorpelbar135",
+        "supplies",
+        "Vendaxzun114"
+      ]
+    },
+    {
+      "id": "m14b_057",
+      "row_order": 57,
+      "p_out": 0.004,
+      "seed": 13,
+      "graph_id": "pout0.004_seed13",
+      "comm_id": 2,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Anorayos33",
+        "located_in",
+        "Quilexpel41"
+      ]
+    },
+    {
+      "id": "m14b_058",
+      "row_order": 58,
+      "p_out": 0.004,
+      "seed": 5,
+      "graph_id": "pout0.004_seed5",
+      "comm_id": 1,
+      "stratum": "within",
+      "v2_kept": false,
+      "triple": [
+        "Solfenyos24",
+        "funded_by",
+        "Kasoldax32"
+      ]
+    },
+    {
+      "id": "m14b_059",
+      "row_order": 59,
+      "p_out": 0.01,
+      "seed": 15,
+      "graph_id": "pout0.01_seed15",
+      "comm_id": 2,
+      "stratum": "cut",
+      "v2_kept": true,
+      "triple": [
+        "Fenfensol38",
+        "founded_by",
+        "Oravengal76"
+      ]
+    }
+  ]
+}
