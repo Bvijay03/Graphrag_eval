@@ -795,6 +795,74 @@ def test_qwen3_14b_feasibility_runner(base_cfg, tmp_path, monkeypatch):
     assert (out_dir / "feasibility_report.md").exists()
 
 
+def test_qwen3_14b_full_pipeline_and_gates(base_cfg, tmp_path, monkeypatch):
+    import csv as _csv
+    import qwen3_14b_run as qr
+
+    cfg = yaml.safe_load(yaml.safe_dump(base_cfg))
+    cfg["experiment"]["p_out_values"] = [0.004, 0.01]
+    cfg["experiment"]["n_graphs"] = 3
+    frozen_dir = tmp_path / "frozen"
+    generate_all_graphs(cfg, frozen_dir)
+
+    # 1. Digest pin guard refuses mismatched ollama list ID
+    cfg_ol = qr.build_14b_config(cfg, backend="ollama")
+    monkeypatch.setattr(qr, "_ollama_list_entry", lambda tag, host_env=None: {"id": "wrongdigest", "line": ""})
+    try:
+        qr._verify_14b_runtime(cfg_ol, expected_model_id=qr.PINNED_MODEL_ID, log=lambda *_a: None)
+        raise AssertionError("Expected RuntimeError on digest mismatch")
+    except RuntimeError as e:
+        assert "bdbd181c33f2" in str(e)
+
+    # 2. Batched run (--max-jobs 2 then resume via bundle zip) + paired 8b baseline
+    cfg_14 = qr.build_14b_config(cfg, backend="mock", n_graphs=3)
+    b1_dir = tmp_path / "b1"
+    b1_zip = tmp_path / "qwen3_14b_bundle.zip"
+    qr.run_14b_session(cfg_14, frozen_dir, b1_dir, max_jobs=2, bundle_path=b1_zip, log=lambda *_a: None)
+    assert len(list((b1_dir / "jobs").glob("*__default.json"))) == 2
+    assert b1_zip.exists()
+
+    b2_dir = tmp_path / "b2"
+    qr.run_14b_session(cfg_14, frozen_dir, b2_dir, restore_from=b1_zip, bundle_path=b1_zip, log=lambda *_a: None)
+    n_done = len(list((b2_dir / "jobs").glob("*__default.json")))
+    assert n_done == 5  # pout0.01_seed2 is disconnected
+
+    # Create a paired 8b mock baseline bundle for paired comparison tests
+    cfg_8 = yaml.safe_load(yaml.safe_dump(cfg))
+    cfg_8["llm"]["model"] = "qwen3:8b"
+    cfg_8["llm"]["mock_keep_fraction"] = 0.4
+    p8_dir = tmp_path / "p8"
+    p8_zip = tmp_path / "bundle_8b.zip"
+    qr.run_14b_session(cfg_8, frozen_dir, p8_dir, bundle_path=p8_zip, log=lambda *_a: None)
+
+    # 3. Pre-unblinding counts-only must contain zero L2/retention numbers
+    cnt = qr.audit_14b_counts(b2_dir, frozen_dir, baseline_bundle=p8_zip, out_dir=b2_dir)
+    assert cnt["0.004"]["n_graphs_done"] == 3 and cnt["0.01"]["n_paired_with_8b"] == 2
+    assert "l2" not in json.dumps(cnt).lower()
+
+    # 4. Blind label sheet (60 items -> 15/cell) and pre-outcome matcher check
+    csv_p, split_p = qr.generate_14b_label_sheet(b2_dir, frozen_dir, b2_dir, per_cell=5, seed=42)
+    rows = list(_csv.DictReader(open(csv_p, encoding="utf-8")))
+    assert len(rows) == 20  # 2 strata x 2 v2 verdicts x 5
+    for idx, r in enumerate(rows):
+        r["label"] = "kept" if idx % 2 == 0 else "absent"
+    with open(csv_p, "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=["id", "fact_text", "context", "label"])
+        w.writeheader()
+        w.writerows(rows)
+    ev = qr.evaluate_14b_labels(csv_p, split_p, out_json=b2_dir / "mc.json", out_md=b2_dir / "mc.md")
+    assert ev["n_total"] == 20 and ev["by_stratum"]["within"]["n"] == 10 and ev["by_stratum"]["cut"]["n"] == 10
+    assert (b2_dir / "mc.md").exists()
+
+    # 5. Outcome analyzer: primary drop-community + keep + 2-density Holm + paired 14b vs 8b
+    res = qr.analyze_14b(b2_dir, frozen_dir, b2_dir, baseline_bundle=p8_zip)
+    assert "drop-community" in res["primary_14b"]["0.004"]
+    assert "p_holm_2" in res["primary_14b"]["0.004"]["drop-community"]["cut_minus_within_b"]
+    assert "p_holm_2" in res["primary_14b"]["0.01"]["drop-community"]["cut_minus_within_all"]
+    assert "0.004" in res["paired_14b_vs_8b"]
+    assert (b2_dir / "qwen3_14b_summary.md").exists()
+
+
 # --- WHAT TO BE ABLE TO EXPLAIN ---
 # 1. Thinking guard tests: Verify OllamaLLM fails loudly on old packages and warns on bloated outputs.
 # 2. QA-disabled & budget tests: Verify qa_n=0 and budget limits stop cleanly and preserve schema.
