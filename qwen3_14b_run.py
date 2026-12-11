@@ -811,7 +811,19 @@ def main():
 
     out_path = Path(a.out)
     out_path.mkdir(parents=True, exist_ok=True)
-    cfg = build_14b_config(yaml.safe_load(open(a.config)), backend=a.backend, n_graphs=a.n_graphs)
+    raw_cfg = yaml.safe_load(open(a.config))
+    if (a.merge_bundles or a.pack_bundle) and not a.backend:
+        if (out_path / "config_used.yaml").exists():
+            raw_cfg = yaml.safe_load((out_path / "config_used.yaml").read_text())
+        elif a.merge_bundles:
+            src0 = Path(a.merge_bundles[0])
+            if src0.is_file() and src0.suffix == ".zip":
+                with zipfile.ZipFile(src0, "r") as zf:
+                    if "config_used.yaml" in zf.namelist():
+                        raw_cfg = yaml.safe_load(zf.read("config_used.yaml").decode())
+            elif (src0 / "config_used.yaml").exists():
+                raw_cfg = yaml.safe_load((src0 / "config_used.yaml").read_text())
+    cfg = build_14b_config(raw_cfg, backend=a.backend, n_graphs=a.n_graphs)
 
     if a.merge_bundles or a.pack_bundle:
         res = merge_14b_bundles(a.merge_bundles or [], a.out, a.frozen_graphs, cfg, bundle_out=a.bundle_out)
