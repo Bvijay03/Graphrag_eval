@@ -1,0 +1,16 @@
+# Python & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Experiment runs, bundles, archives, and upload zips
+runs/
+bundles/
+archive/
+kaggle_packages/
+*.zip
+test_frozen/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
