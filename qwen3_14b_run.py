@@ -61,7 +61,7 @@ from session import (
 PINNED_MODEL_TAG = "qwen3:14b"
 PINNED_MODEL_ID = "bdbd181c33f2"
 PINNED_OLLAMA_PY = "0.6.5"
-CHECKPOINT_EVERY_JOBS = 2
+CHECKPOINT_EVERY_JOBS = 1
 
 
 def build_14b_config(cfg, backend=None, n_graphs=None, model=PINNED_MODEL_TAG):
@@ -121,7 +121,14 @@ def _verify_14b_runtime(cfg, host=None, expected_model_id=PINNED_MODEL_ID, log=p
     return env_snap
 
 
-def _init_default_queue(cfg, run_dir, manifest):
+def _atomic_write_text(path, text, tag=""):
+    p = Path(path)
+    tmp = p.with_name(f"{p.name}.tmp_{os.getpid()}_{tag}")
+    tmp.write_text(text)
+    tmp.replace(p)
+
+
+def _init_default_queue(cfg, run_dir, manifest, write_queue=True):
     """Build or sync queue.json covering ONLY 'default' condition for all connected frozen graphs."""
     run_path = Path(run_dir)
     ex = cfg["experiment"]
@@ -153,13 +160,62 @@ def _init_default_queue(cfg, run_dir, manifest):
                 "fingerprint": fp,
                 "status": status,
             })
-    (run_path / "queue.json").write_text(json.dumps(queue, indent=2))
+    if write_queue:
+        _atomic_write_text(run_path / "queue.json", json.dumps(queue, indent=2), tag="q")
     return queue
 
 
+def _safe_write_bundle(cfg, run_path, frozen_path, manifest, manifest_info, bundle_path, worker_id=0):
+    """Rebuild queue.json from jobs on disk and atomically write bundle zip."""
+    _init_default_queue(cfg, run_path, manifest, write_queue=True)
+    if not bundle_path:
+        return write_bundle(run_path, manifest_info, bundle_path=None)
+    bp = Path(bundle_path)
+    tmp_zip = bp.with_name(f"{bp.stem}.tmp_{os.getpid()}_{worker_id}.zip")
+    written = write_bundle(run_path, manifest_info, bundle_path=str(tmp_zip))
+    Path(written).replace(bp)
+    return bp
+
+
+def merge_14b_bundles(sources, out_dir, frozen_graphs, cfg, bundle_out=None, log=print):
+    """Merge one or more partial qwen3_14b bundles/dirs into out_dir (verifying manifest & fingerprints)."""
+    run_path = Path(out_dir)
+    (run_path / "jobs").mkdir(parents=True, exist_ok=True)
+    frozen_path = Path(frozen_graphs)
+    manifest_file = frozen_path / "manifest.json"
+    manifest = json.loads(manifest_file.read_text())
+    expected_ghash = graph_config_hash(cfg)
+    if manifest.get("graph_config_hash") != expected_ghash:
+        raise RuntimeError(
+            f"Frozen graphs manifest hash ({manifest.get('graph_config_hash')}) "
+            f"does not match config ({expected_ghash})."
+        )
+    manifest_info = {
+        "graph_config_hash": expected_ghash,
+        "manifest_sha256": sha256_file(manifest_file),
+    }
+
+    imported = 0
+    for src in sources:
+        before = len(list((run_path / "jobs").glob("*__default.json")))
+        restore_bundle(str(src), run_path, cfg, frozen_path, log=log)
+        after = len(list((run_path / "jobs").glob("*__default.json")))
+        imported += max(0, after - before)
+
+    _atomic_write_text(run_path / "config_used.yaml", yaml.safe_dump(cfg), tag="merge")
+    queue = _init_default_queue(cfg, run_path, manifest, write_queue=True)
+    done = sum(1 for j in queue if j["status"] == "done")
+    bp = _safe_write_bundle(cfg, run_path, frozen_path, manifest, manifest_info, bundle_out) if bundle_out else None
+    log(f"Merged {len(sources)} source(s): {done}/{len(queue)} done (+{imported} new)." + (f" Saved {bp}" if bp else ""))
+    return {"done": done, "total": len(queue), "bundle": str(bp) if bp else None}
+
+
 def run_14b_session(cfg, frozen_graphs, out_dir, ollama_host=None, max_jobs=None, max_hours=None,
-                    restore_from=None, bundle_path=None, expected_model_id=PINNED_MODEL_ID, log=print):
+                    restore_from=None, bundle_path=None, expected_model_id=PINNED_MODEL_ID,
+                    worker_id=0, num_workers=1, reverse=False, log=print):
     """Run resumable default-only qwen3:14b summarization jobs and save qwen3_14b_bundle.zip."""
+    if num_workers < 1 or not (0 <= worker_id < num_workers):
+        raise ValueError(f"Invalid worker_id={worker_id} for num_workers={num_workers}")
     run_path = Path(out_dir)
     (run_path / "jobs").mkdir(parents=True, exist_ok=True)
     frozen_path = Path(frozen_graphs)
@@ -178,29 +234,32 @@ def run_14b_session(cfg, frozen_graphs, out_dir, ollama_host=None, max_jobs=None
         "manifest_sha256": sha256_file(manifest_file),
     }
 
-    if restore_from:
+    if restore_from and worker_id == 0:
         restore_bundle(restore_from, run_path, cfg, frozen_path, log=log)
 
-    (run_path / "config_used.yaml").write_text(yaml.safe_dump(cfg))
+    _atomic_write_text(run_path / "config_used.yaml", yaml.safe_dump(cfg), tag=f"w{worker_id}")
     env_snap = _verify_14b_runtime(cfg, host=ollama_host, expected_model_id=expected_model_id, log=log)
     _verify_ollama_version(cfg, run_path, env_snap)
-    (run_path / "env.json").write_text(json.dumps(env_snap, indent=2))
+    _atomic_write_text(run_path / "env.json", json.dumps(env_snap, indent=2), tag=f"w{worker_id}")
 
-    queue = _init_default_queue(cfg, run_path, manifest)
+    queue = _init_default_queue(cfg, run_path, manifest, write_queue=(worker_id == 0))
     total_jobs = len(queue)
-    done_total = sum(1 for j in queue if j["status"] == "done")
+    ordered = list(reversed(queue)) if reverse else list(queue)
+    my_jobs = [j for i, j in enumerate(ordered) if (i % num_workers) == worker_id and j["status"] != "done"]
+    batch_target = min(len(my_jobs), max_jobs) if max_jobs is not None else len(my_jobs)
     jobs_run_now = 0
     t_start = time.time()
 
     try:
-        for job in queue:
-            if job["status"] == "done":
+        for job in my_jobs:
+            jfile = run_path / "jobs" / f"{job['graph_id']}__default.json"
+            if jfile.exists():
                 continue
             if max_jobs is not None and jobs_run_now >= max_jobs:
-                log(f"Reached --max-jobs={max_jobs}. Stopping cleanly ({done_total}/{total_jobs} done).")
+                log(f"[W{worker_id}] Reached --max-jobs={max_jobs}. Stopping cleanly.")
                 break
             if max_hours is not None and (time.time() - t_start) / 3600.0 >= max_hours:
-                log(f"Reached --max-hours={max_hours:.2f}. Stopping cleanly ({done_total}/{total_jobs} done).")
+                log(f"[W{worker_id}] Reached --max-hours={max_hours:.2f}. Stopping cleanly.")
                 break
 
             _verify_ollama_version(cfg, run_path, env_snap)
@@ -208,53 +267,52 @@ def run_14b_session(cfg, frozen_graphs, out_dir, ollama_host=None, max_jobs=None
             try:
                 rec = run_job(cfg, frozen_path, manifest, job, env_snap, marker_variant=None, host=ollama_host)
             except Exception as err:
-                job["status"] = "failed"
-                job["error"] = str(err)
-                (run_path / "queue.json").write_text(json.dumps(queue, indent=2))
+                if num_workers == 1:
+                    job["status"] = "failed"
+                    job["error"] = str(err)
+                    _atomic_write_text(run_path / "queue.json", json.dumps(queue, indent=2), tag=f"err{worker_id}")
                 raise
 
             job_sec = time.perf_counter() - t_job
-            jfile = run_path / "jobs" / f"{job['graph_id']}__default.json"
-            tmp_file = jfile.with_suffix(".tmp")
+            tmp_file = jfile.with_suffix(f".tmp_w{worker_id}")
             tmp_file.write_text(json.dumps(rec))
             tmp_file.replace(jfile)
 
-            job["status"] = "done"
-            done_total += 1
             jobs_run_now += 1
-            (run_path / "queue.json").write_text(json.dumps(queue, indent=2))
-
+            done_disk = len(list((run_path / "jobs").glob("*__default.json")))
             elapsed = time.time() - t_start
             mean_sec = elapsed / jobs_run_now
-            eta_h = ((total_jobs - done_total) * mean_sec) / 3600.0
+            batch_eta_h = (max(0, batch_target - jobs_run_now) * mean_sec) / 3600.0
+            full_eta_h = (max(0, total_jobs - done_disk) * mean_sec) / (3600.0 * num_workers)
             log(
-                f"[{done_total}/{total_jobs}] {job['graph_id']}: {job_sec:.1f}s "
+                f"[W{worker_id} {done_disk}/{total_jobs}] {job['graph_id']}: {job_sec:.1f}s "
                 f"(mean={rec['seconds_per_call']:.1f}s/call, mean_tok={rec['mean_completion_tokens']:.0f}, "
-                f"at_cap={rec['n_at_cap']}, ETA={eta_h:.2f}h)"
+                f"at_cap={rec['n_at_cap']}, batch_ETA={batch_eta_h:.2f}h, all38_ETA={full_eta_h:.2f}h)"
             )
 
-            if jobs_run_now % CHECKPOINT_EVERY_JOBS == 0:
-                bp = write_bundle(run_path, manifest_info, bundle_path=bundle_path)
-                log(f"Checkpoint bundle saved: {bp}")
+            if worker_id == 0 and jobs_run_now % CHECKPOINT_EVERY_JOBS == 0:
+                bp = _safe_write_bundle(cfg, run_path, frozen_path, manifest, manifest_info, bundle_path, worker_id)
+                log(f"Checkpoint bundle saved: {bp} ({done_disk}/{total_jobs} done)")
     finally:
-        (run_path / "queue.json").write_text(json.dumps(queue, indent=2))
-        all_comp, job_tc = [], []
-        cap = int(cfg["llm"].get("num_predict", DEFAULT_NUM_PREDICT))
-        for jf in sorted((run_path / "jobs").glob("*__default.json")):
-            jd = json.loads(jf.read_text())
-            all_comp.extend(jd.get("completion_tokens", {}).values())
-            chars = sum(len(s) for s in jd.get("summaries", {}).values())
-            job_tc.append((f"{jd['graph_id']}__default", jd.get("total_completion_tokens", 0), chars))
-        if all_comp and any(t > 0 for t in all_comp):
-            near = sum(1 for t in all_comp if t >= 0.95 * cap)
-            at_cap = sum(1 for t in all_comp if t >= cap)
-            log(f"Completion tokens ({len(all_comp)} calls): at_cap={at_cap}, near_cap={near}, max={max(all_comp)}")
-        for fl in check_tokens_per_char(job_tc)[0]:
-            log(f"WARNING thinking guard: {fl['job_id']} ({fl['tokens_per_char']:.3f} tok/char)")
-        bp = write_bundle(run_path, manifest_info, bundle_path=bundle_path)
-        log(f"Bundle saved: {bp} ({done_total}/{total_jobs} jobs done).")
+        if worker_id == 0:
+            all_comp, job_tc = [], []
+            cap = int(cfg["llm"].get("num_predict", DEFAULT_NUM_PREDICT))
+            for jf in sorted((run_path / "jobs").glob("*__default.json")):
+                jd = json.loads(jf.read_text())
+                all_comp.extend(jd.get("completion_tokens", {}).values())
+                chars = sum(len(s) for s in jd.get("summaries", {}).values())
+                job_tc.append((f"{jd['graph_id']}__default", jd.get("total_completion_tokens", 0), chars))
+            if all_comp and any(t > 0 for t in all_comp):
+                near = sum(1 for t in all_comp if t >= 0.95 * cap)
+                at_cap = sum(1 for t in all_comp if t >= cap)
+                log(f"Completion tokens ({len(all_comp)} calls): at_cap={at_cap}, near_cap={near}, max={max(all_comp)}")
+            for fl in check_tokens_per_char(job_tc)[0]:
+                log(f"WARNING thinking guard: {fl['job_id']} ({fl['tokens_per_char']:.3f} tok/char)")
+            bp = _safe_write_bundle(cfg, run_path, frozen_path, manifest, manifest_info, bundle_path, worker_id)
+            done_disk = len(list((run_path / "jobs").glob("*__default.json")))
+            log(f"Bundle saved: {bp} ({done_disk}/{total_jobs} jobs done).")
 
-    return queue
+    return _init_default_queue(cfg, run_path, manifest, write_queue=(worker_id == 0))
 
 
 def _load_jobs_from_source(source_path):
@@ -733,9 +791,14 @@ def main():
     ap.add_argument("--backend", help="override llm.backend (e.g. ollama or mock)")
     ap.add_argument("--n-graphs", type=int, help="override experiment.n_graphs (20 gives 19 connected/density)")
     ap.add_argument("--ollama-host", help="Ollama server URL")
+    ap.add_argument("--worker-id", type=int, default=0)
+    ap.add_argument("--num-workers", type=int, default=1)
+    ap.add_argument("--reverse", action="store_true", help="process pending queue from back to front")
     ap.add_argument("--max-jobs", type=int)
     ap.add_argument("--max-hours", type=float)
     ap.add_argument("--restore", help="previous qwen3_14b_bundle.zip or dir to resume")
+    ap.add_argument("--merge-bundles", nargs="+", help="merge one or more partial bundles into --out")
+    ap.add_argument("--pack-bundle", action="store_true", help="repack --out into --bundle-out without running jobs")
     ap.add_argument("--bundle-out", help="path to write resumable qwen3_14b_bundle.zip")
     ap.add_argument("--baseline-bundle", help="Phase 1 bundle (10).zip for paired 8b vs 14b comparison")
     ap.add_argument("--allow-any-digest", action="store_true", help="skip pinned ID bdbd181c33f2 check")
@@ -749,6 +812,11 @@ def main():
     out_path = Path(a.out)
     out_path.mkdir(parents=True, exist_ok=True)
     cfg = build_14b_config(yaml.safe_load(open(a.config)), backend=a.backend, n_graphs=a.n_graphs)
+
+    if a.merge_bundles or a.pack_bundle:
+        res = merge_14b_bundles(a.merge_bundles or [], a.out, a.frozen_graphs, cfg, bundle_out=a.bundle_out)
+        print(json.dumps(res, indent=2))
+        return
 
     if a.counts_only:
         res = audit_14b_counts(a.out, a.frozen_graphs, baseline_bundle=a.baseline_bundle, out_dir=a.out)
@@ -780,6 +848,7 @@ def main():
         max_jobs=a.max_jobs, max_hours=a.max_hours,
         restore_from=a.restore, bundle_path=a.bundle_out,
         expected_model_id=None if a.allow_any_digest else PINNED_MODEL_ID,
+        worker_id=a.worker_id, num_workers=a.num_workers, reverse=a.reverse,
     )
 
 

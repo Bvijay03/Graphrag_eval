@@ -814,16 +814,26 @@ def test_qwen3_14b_full_pipeline_and_gates(base_cfg, tmp_path, monkeypatch):
     except RuntimeError as e:
         assert "bdbd181c33f2" in str(e)
 
-    # 2. Batched run (--max-jobs 2 then resume via bundle zip) + paired 8b baseline
+    # 2. Multi-account & dual-worker test: forward Account 1 (2 jobs) + reverse Account 2 (2 workers) + merge
     cfg_14 = qr.build_14b_config(cfg, backend="mock", n_graphs=3)
     b1_dir = tmp_path / "b1"
-    b1_zip = tmp_path / "qwen3_14b_bundle.zip"
+    b1_zip = tmp_path / "acc1_bundle.zip"
     qr.run_14b_session(cfg_14, frozen_dir, b1_dir, max_jobs=2, bundle_path=b1_zip, log=lambda *_a: None)
     assert len(list((b1_dir / "jobs").glob("*__default.json"))) == 2
     assert b1_zip.exists()
 
-    b2_dir = tmp_path / "b2"
-    qr.run_14b_session(cfg_14, frozen_dir, b2_dir, restore_from=b1_zip, bundle_path=b1_zip, log=lambda *_a: None)
+    acc2_dir = tmp_path / "acc2"
+    acc2_zip = tmp_path / "acc2_bundle.zip"
+    qr.run_14b_session(cfg_14, frozen_dir, acc2_dir, max_jobs=2, worker_id=0, num_workers=2, reverse=True,
+                       bundle_path=acc2_zip, log=lambda *_a: None)
+    qr.run_14b_session(cfg_14, frozen_dir, acc2_dir, max_jobs=1, worker_id=1, num_workers=2, reverse=True,
+                       bundle_path=acc2_zip, log=lambda *_a: None)
+    assert len(list((acc2_dir / "jobs").glob("*__default.json"))) == 3
+
+    b2_dir = tmp_path / "b2_merged"
+    merged_zip = tmp_path / "merged_14b_bundle.zip"
+    mres = qr.merge_14b_bundles([b1_zip, acc2_dir], b2_dir, frozen_dir, cfg_14, bundle_out=merged_zip, log=lambda *_a: None)
+    assert mres["done"] == 5 and mres["total"] == 5 and merged_zip.exists()
     n_done = len(list((b2_dir / "jobs").glob("*__default.json")))
     assert n_done == 5  # pout0.01_seed2 is disconnected
 
